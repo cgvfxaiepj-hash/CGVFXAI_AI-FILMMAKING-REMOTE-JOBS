@@ -1,6 +1,6 @@
 # CGVFXAI EDUCATION AND PRODUCTION JOBS
 
-Updated 2026-12-30: 375 open, 0 new
+Updated 2026-12-30: 373 open, 0 new
 
 ## AI Jobs
 
@@ -67,7 +67,6 @@ Updated 2026-12-30: 375 open, 0 new
 - [Senior VFX Artist (Stylized Games | Unity3D) Europe](https://himalayas.app/companies/beffio/jobs/senior-vfx-artist-stylized-games-unity3d-europe?utm_source=api), Beffio (Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Faroe Islands, Finland, France, Germany, Gibraltar, Greece, Guernsey, Holy See (Vatican City State), Hungary, Iceland, Ireland, Isle of Man, Italy, Jersey, Kosovo, Latvia, Liechtenstein, Lithuania, Luxembourg, Malta, Moldova, Monaco, Montenegro, Netherlands, North Macedonia, Norway, Poland, Portugal, Romania, San Marino, Serbia, Slovakia, Slovenia, Spain, Svalbard and Jan Mayen, Sweden, Switzerland, Ukraine, United Kingdom, Åland Islands), via Himalayas
 - [VFX Artist](https://himalayas.app/companies/pole-to-win-international/jobs/vfx-artist?utm_source=api), Pole To Win International (Brazil), via Himalayas
 - [Senior VFX Artist](https://himalayas.app/companies/keywords-studios-plc/jobs/senior-vfx-artist?utm_source=api), Keywords Studios Plc (Austria, Belgium, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, Ireland, Italy, Latvia, Lithuania, Luxembourg, Malta, Netherlands, Poland, Portugal, Romania, Slovakia, Slovenia, Spain, Sweden, United Kingdom), via Himalayas
-- [VFX Artist](https://himalayas.app/companies/jobsforlebanon/jobs/vfx-artist?utm_source=api), Jobs for Humanity (Kuwait), via Himalayas
 - [エフェクトアーティスト (VFX)](https://himalayas.app/companies/keywords-studios-plc/jobs/vfx-716304265?utm_source=api), Keywords Studios Plc (Japan), via Himalayas
 - [Freela VFX](https://himalayas.app/companies/o2-filmes/jobs/freela-vfx?utm_source=api), O2 Filmes (Brazil), via Himalayas
 - [Film & VFX Expert - Evaluator](https://himalayas.app/companies/mercor/jobs/film-vfx-expert-evaluator?utm_source=api), Mercor (Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam), via Himalayas
@@ -202,8 +201,8 @@ Updated 2026-12-30: 375 open, 0 new
 - [Senior Technical Artist, Rigging - Unpublished R&D Product](https://www.riotgames.com/en/work-with-us/job/8410913?gh_jid=8410913), Riotgames (Shanghai, China), via Company site
 - [Senior VFX Artist - Unpublished R&D Product](https://www.riotgames.com/en/work-with-us/job/8279807?gh_jid=8279807), Riotgames (Shanghai, China), via Company site
 - [Technical Artist, Tools & Pipeline - Unpublished R&D Product](https://www.riotgames.com/en/work-with-us/job/8398161?gh_jid=8398161), Riotgames (Sydney, Australia), via Company site
-- [Lead Character Artist](https://epicgames.com/careers/jobs/6286042004?gh_jid=6286042004), Epicgames (BLANK,BLANK,Multiple Locations), via Company site
 - [Lead Character Artist](https://epicgames.com/careers/jobs/6284369004?gh_jid=6284369004), Epicgames (Cary,North Carolina,United States), via Company site
+- [Lead Character Artist](https://epicgames.com/careers/jobs/6286042004?gh_jid=6286042004), Epicgames (BLANK,BLANK,Multiple Locations), via Company site
 - [Principal Animator](https://epicgames.com/careers/jobs/6242257004?gh_jid=6242257004), Epicgames (Cary,North Carolina,United States), via Company site
 - [Principal Animator](https://epicgames.com/careers/jobs/6266520004?gh_jid=6266520004), Epicgames (BLANK,BLANK,Multiple Locations), via Company site
 - [Senior Character Artist](https://epicgames.com/careers/jobs/6224462004?gh_jid=6224462004), Epicgames (Cary,North Carolina,United States), via Company site
@@ -311,7 +310,6 @@ Updated 2026-12-30: 375 open, 0 new
 - [Senior Motion Designer](https://himalayas.app/companies/pitchday/jobs/senior-motion-designer?utm_source=api), Pitchday (India, Indonesia, Philippines, Singapore, Vietnam), via Himalayas
 - [Temp Senior Motion Designer](https://himalayas.app/companies/global-overview/jobs/temp-senior-motion-designer?utm_source=api), Global Overview (United States), via Himalayas
 - [Motion Graphics Designer](https://himalayas.app/companies/rvp-consultants/jobs/motion-graphics-designer?utm_source=api), RVP Consultants (India), via Himalayas
-- [Motion Designer - Remote - RTG (Immediate Hire)](https://himalayas.app/companies/robusta/jobs/motion-designer-remote-rtg-immediate-hire?utm_source=api), robusta (Saudi Arabia), via Himalayas
 - [Motion Graphics Designer (BBS899)](https://himalayas.app/companies/hire-overseas/jobs/motion-graphics-designer-bbs899?utm_source=api), Hire Overseas (Philippines), via Himalayas
 - [Motion Designer](https://himalayas.app/companies/publicis-groupe/jobs/motion-designer?utm_source=api), Publicis Groupe (Costa Rica), via Himalayas
 - [Video Editor Performance Marketing (m/w/d) Portugal](https://himalayas.app/companies/beilmann-marketing-gmbh/jobs/video-editor-performance-marketing-m-w-d-portugal?utm_source=api), Beilmann Marketing GmbH (Portugal), via Himalayas
