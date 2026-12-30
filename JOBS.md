@@ -1,9 +1,15 @@
 # CGVFXAI EDUCATION AND PRODUCTION JOBS
 
-Updated 2026-12-30: 303 open, 0 new
+Updated 2026-12-30: 375 open, 74 new
 
-## AI Remote Jobs
+## AI Jobs
 
+- NEW: [Creator and Influencer Partnerships Manager](https://jobs.ashbyhq.com/pika/4a4c57d7-0991-4bc2-9273-a6d5a18a3fef), Pika (Palo Alto HQ), via Company site
+- NEW: [YouTube Producer & Editor](https://jobs.ashbyhq.com/pika/b9fdb9fb-dfe0-4774-9396-27de3d2d54b4), Pika (Palo Alto HQ), via Company site
+- NEW: [AI Video Artist](https://job-boards.greenhouse.io/heygen/jobs/5334155007), Heygen (Los Angeles, San Francisco), via Company site
+- NEW: [AI Video Creator](https://job-boards.greenhouse.io/heygen/jobs/5265289007), Heygen (Los Angeles, San Francisco), via Company site
+- NEW: [Creator In Residence (Instagram)](https://job-boards.greenhouse.io/heygen/jobs/5285224007), Heygen (Los Angeles, San Francisco), via Company site
+- NEW: [Technical Director - AI Roblox Studio](https://careers.roblox.com/jobs/8046794?gh_jid=8046794), Roblox (San Mateo, CA, United States), via Company site
 - [Film & VFX Expert - Evaluator - AI Trainer](https://himalayas.app/companies/mercor/jobs/film-vfx-expert-evaluator-ai-trainer?utm_source=api), Mercor (Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam), via Himalayas
 - [AI Performance Video Designer](https://himalayas.app/companies/wow-remote-teams/jobs/ai-performance-video-designer?utm_source=api), WOW Remote Teams (Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Canada, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Curaçao, Dominica, Dominican Republic, Ecuador, El Salvador, Falkland Islands (Malvinas), French Guiana, Greenland, Grenada, Guadeloupe, Guatemala, Guyana, Haiti, Honduras, Jamaica, Martinique, Mexico, Montserrat, Nicaragua, Panama, Paraguay, Peru, Puerto Rico, Saint Barthélemy, Saint Kitts and Nevis, Saint Lucia, Saint Martin (French part), Saint Pierre and Miquelon, Saint Vincent and the Grenadines, Sint Maarten (Dutch part), Suriname, Trinidad and Tobago, Turks and Caicos Islands, United States, United States Minor Outlying Islands, Uruguay, Venezuela, Virgin Islands, British, Virgin Islands, U.S.), via Himalayas
 - [3D Artist - MacBook Expert - AI Trainer](https://himalayas.app/companies/mercor/jobs/3d-artist-macbook-expert-ai-trainer?utm_source=api), Mercor (Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam), via Himalayas
@@ -52,8 +58,64 @@ Updated 2026-12-30: 303 open, 0 new
 - [AI Video Editor (Remote India)](https://verticaldramajobs.com/jobs/early-VDJDEC0926OB9BH), Company not named (Vertical Drama Jobs) (India, contract), via CGVFXAI team
 - [AI Filmmaker, Cinematic Storytelling](https://www.jobleads.com/us/job/remote-ai-filmmaker-cinematic-storytelling-generative-video--united-states--e1dd351d31a090d7a9d552ffb97b4dc68), EverAI (via JobLeads) (Listed in the United States), via CGVFXAI team
 
-## 3D & VFX Remote Jobs
+## 3D & VFX Jobs
 
+- NEW: [CG Generalist (Vancouver)](https://himalayas.app/companies/fusefx/jobs/cg-generalist-vancouver?utm_source=api), FuseFX (Canada), via Himalayas
+- NEW: [3D Character Artist (Contract)](https://www.riotgames.com/en/work-with-us/job/8282210?gh_jid=8282210), Riotgames (Guangzhou, China), via Company site
+- NEW: [3D Character Artist - Unpublished R&D Product](https://www.riotgames.com/en/work-with-us/job/8279690?gh_jid=8279690), Riotgames (Shanghai, China), via Company site
+- NEW: [3D Environment Artist - Unpublished R&D Product (Contract)](https://www.riotgames.com/en/work-with-us/job/7271195?gh_jid=7271195), Riotgames (Guangzhou, China), via Company site
+- NEW: [Manager, VFX Art - Teamfight Tactics](https://www.riotgames.com/en/work-with-us/job/7312899?gh_jid=7312899), Riotgames (Singapore), via Company site
+- NEW: [Manager, VFX Art - Unpublished R&D Product](https://www.riotgames.com/en/work-with-us/job/7615781?gh_jid=7615781), Riotgames (Singapore), via Company site
+- NEW: [Manager, VFX Art - VALORANT](https://www.riotgames.com/en/work-with-us/job/8073587?gh_jid=8073587), Riotgames (Singapore), via Company site
+- NEW: [Principal Rendering Technical Artist, Optimization - Unpublished R&D Product](https://www.riotgames.com/en/work-with-us/job/8356677?gh_jid=8356677), Riotgames (Los Angeles, USA; Mercer Island, USA), via Company site
+- NEW: [Principal VFX Artist - Unpublished R&D Product](https://www.riotgames.com/en/work-with-us/job/8354628?gh_jid=8354628), Riotgames (Los Angeles, USA; Mercer Island, USA), via Company site
+- NEW: [Rendering Technical Artist - Unpublished R&D Product](https://www.riotgames.com/en/work-with-us/job/8302365?gh_jid=8302365), Riotgames (Shanghai, China), via Company site
+- NEW: [Senior 3D Environment Artist - VALORANT, Maps](https://www.riotgames.com/en/work-with-us/job/8368573?gh_jid=8368573), Riotgames (Los Angeles, USA; Mercer Island, USA), via Company site
+- NEW: [Senior Technical Artist, Animation - Unpublished R&D Product](https://www.riotgames.com/en/work-with-us/job/8082804?gh_jid=8082804), Riotgames (Shanghai, China), via Company site
+- NEW: [Senior Technical Artist, Rigging - Unpublished R&D Product](https://www.riotgames.com/en/work-with-us/job/8410913?gh_jid=8410913), Riotgames (Shanghai, China), via Company site
+- NEW: [Senior VFX Artist - Unpublished R&D Product](https://www.riotgames.com/en/work-with-us/job/8279807?gh_jid=8279807), Riotgames (Shanghai, China), via Company site
+- NEW: [Technical Artist, Tools & Pipeline - Unpublished R&D Product](https://www.riotgames.com/en/work-with-us/job/8398161?gh_jid=8398161), Riotgames (Sydney, Australia), via Company site
+- NEW: [Lead Character Artist](https://epicgames.com/careers/jobs/6284369004?gh_jid=6284369004), Epicgames (Cary,North Carolina,United States), via Company site
+- NEW: [Lead Character Artist](https://epicgames.com/careers/jobs/6286042004?gh_jid=6286042004), Epicgames (BLANK,BLANK,Multiple Locations), via Company site
+- NEW: [Principal Animator](https://epicgames.com/careers/jobs/6242257004?gh_jid=6242257004), Epicgames (Cary,North Carolina,United States), via Company site
+- NEW: [Principal Animator](https://epicgames.com/careers/jobs/6266520004?gh_jid=6266520004), Epicgames (BLANK,BLANK,Multiple Locations), via Company site
+- NEW: [Senior Character Artist](https://epicgames.com/careers/jobs/6224462004?gh_jid=6224462004), Epicgames (Cary,North Carolina,United States), via Company site
+- NEW: [Senior Character Artist](https://epicgames.com/careers/jobs/6224464004?gh_jid=6224464004), Epicgames (BLANK,BLANK,Multiple Locations), via Company site
+- NEW: [3D Animator - Marvel Strike Force](https://job-boards.greenhouse.io/scopely/jobs/5494713008?gh_jid=5494713008), Scopely (MX - Mexico City, Mexico), via Company site
+- NEW: [Associate VFX Artist - Marvel Strike Force](https://job-boards.greenhouse.io/scopely/jobs/5483045008?gh_jid=5483045008), Scopely (MX - Mexico City, Mexico), via Company site
+- NEW: [Principal Environment Artist - Unannounced Project](https://job-boards.greenhouse.io/scopely/jobs/5517242008?gh_jid=5517242008), Scopely (US - United States), via Company site
+- NEW: [Senior Technical Artist - Unannounced Project](https://job-boards.greenhouse.io/scopely/jobs/5477868008?gh_jid=5477868008), Scopely (ES - Barcelona, Spain), via Company site
+- NEW: [Technical Artist - Pokémon GO | テクニカルアーティスト - ポケモンGO](https://job-boards.greenhouse.io/scopely/jobs/5467729008?gh_jid=5467729008), Scopely (JP - Tokyo, Japan), via Company site
+- NEW: [Technical VFX Artist - Pokémon GO | テクニカル VFX アーティスト - ポケモンGO](https://job-boards.greenhouse.io/scopely/jobs/5467727008?gh_jid=5467727008), Scopely (JP - Tokyo, Japan), via Company site
+- NEW: [Senior Technical Artist](https://careers.roblox.com/jobs/8304814?gh_jid=8304814), Roblox (San Mateo, CA, United States), via Company site
+- NEW: [Animateur / Animator](https://job-boards.greenhouse.io/sonypicturesimageworks/jobs/5357899003), Sonypicturesimageworks (Montréal, Quebec, Canada), via Company site
+- NEW: [Animateur d’expérience / Experienced Animator](https://job-boards.greenhouse.io/sonypicturesimageworks/jobs/5357922003), Sonypicturesimageworks (Montréal, Quebec, Canada), via Company site
+- NEW: [Animator](https://job-boards.greenhouse.io/sonypicturesimageworks/jobs/4356606003), Sonypicturesimageworks (Vancouver, British Columbia, Canada), via Company site
+- NEW: [Artiste principal ou artiste principale en développement de l’apparence / Senior Look Development Artist](https://job-boards.greenhouse.io/sonypicturesimageworks/jobs/7529417003), Sonypicturesimageworks (Montréal, Quebec, Canada), via Company site
+- NEW: [Character FX Artist](https://job-boards.greenhouse.io/sonypicturesimageworks/jobs/4363707003), Sonypicturesimageworks (Vancouver, British Columbia, Canada), via Company site
+- NEW: [Compositeur / Compositor](https://job-boards.greenhouse.io/sonypicturesimageworks/jobs/5357950003), Sonypicturesimageworks (Montréal, Quebec, Canada), via Company site
+- NEW: [Compositeur d’expérience / Experienced Compositor](https://job-boards.greenhouse.io/sonypicturesimageworks/jobs/5357955003), Sonypicturesimageworks (Montréal, Quebec, Canada), via Company site
+- NEW: [Compositor](https://job-boards.greenhouse.io/sonypicturesimageworks/jobs/4363718003), Sonypicturesimageworks (Vancouver, British Columbia, Canada), via Company site
+- NEW: [Développeur(euse) logiciel  - Simulation (Houdini) / Simulation (Houdini) - Senior Technical Developer](https://job-boards.greenhouse.io/sonypicturesimageworks/jobs/7626867003), Sonypicturesimageworks (Montréal, Quebec, Canada), via Company site
+- NEW: [Directeur(trice) technique de pipeline – niveau expérimenté / Experienced Pipeline TD](https://job-boards.greenhouse.io/sonypicturesimageworks/jobs/7619090003), Sonypicturesimageworks (Montréal, Quebec, Canada), via Company site
+- NEW: [Environment Artist](https://job-boards.greenhouse.io/sonypicturesimageworks/jobs/6669063003), Sonypicturesimageworks (Vancouver, British Columbia, Canada), via Company site
+- NEW: [Experienced Animator](https://job-boards.greenhouse.io/sonypicturesimageworks/jobs/4363701003), Sonypicturesimageworks (Vancouver, British Columbia, Canada), via Company site
+- NEW: [Experienced Character FX Artist](https://job-boards.greenhouse.io/sonypicturesimageworks/jobs/4363708003), Sonypicturesimageworks (Vancouver, British Columbia, Canada), via Company site
+- NEW: [Experienced Compositor](https://job-boards.greenhouse.io/sonypicturesimageworks/jobs/4363719003), Sonypicturesimageworks (Vancouver, British Columbia, Canada), via Company site
+- NEW: [Experienced FX Artist](https://job-boards.greenhouse.io/sonypicturesimageworks/jobs/4363728003), Sonypicturesimageworks (Vancouver, British Columbia, Canada), via Company site
+- NEW: [Experienced Layout Artist](https://job-boards.greenhouse.io/sonypicturesimageworks/jobs/4363736003), Sonypicturesimageworks (Vancouver, British Columbia, Canada), via Company site
+- NEW: [Experienced Matte Painter](https://job-boards.greenhouse.io/sonypicturesimageworks/jobs/4363744003), Sonypicturesimageworks (Vancouver, British Columbia, Canada), via Company site
+- NEW: [Experienced Modeler](https://job-boards.greenhouse.io/sonypicturesimageworks/jobs/4363749003), Sonypicturesimageworks (Vancouver, British Columbia, Canada), via Company site
+- NEW: [Experienced Pipeline TD](https://job-boards.greenhouse.io/sonypicturesimageworks/jobs/4363786003), Sonypicturesimageworks (Vancouver, British Columbia, Canada), via Company site
+- NEW: [Experienced Texture Artist](https://job-boards.greenhouse.io/sonypicturesimageworks/jobs/4363799003), Sonypicturesimageworks (Vancouver, British Columbia, Canada), via Company site
+- NEW: [FX Artist](https://job-boards.greenhouse.io/sonypicturesimageworks/jobs/4363727003), Sonypicturesimageworks (Vancouver, British Columbia, Canada), via Company site
+- NEW: [Layout Artist](https://job-boards.greenhouse.io/sonypicturesimageworks/jobs/4363735003), Sonypicturesimageworks (Vancouver, British Columbia, Canada), via Company site
+- NEW: [Look Development Artist](https://job-boards.greenhouse.io/sonypicturesimageworks/jobs/6659179003), Sonypicturesimageworks (Vancouver, British Columbia, Canada), via Company site
+- NEW: [Matte Painter](https://job-boards.greenhouse.io/sonypicturesimageworks/jobs/4363743003), Sonypicturesimageworks (Vancouver, British Columbia, Canada), via Company site
+- NEW: [Modeler](https://job-boards.greenhouse.io/sonypicturesimageworks/jobs/4363748003), Sonypicturesimageworks (Vancouver, British Columbia, Canada), via Company site
+- NEW: [Pipeline TD](https://job-boards.greenhouse.io/sonypicturesimageworks/jobs/4363785003), Sonypicturesimageworks (Vancouver, British Columbia, Canada), via Company site
+- NEW: [Simulation (Houdini) - Technical Engineer](https://job-boards.greenhouse.io/sonypicturesimageworks/jobs/7626940003), Sonypicturesimageworks (Vancouver, British Columbia, Canada), via Company site
+- NEW: [Texture Artist](https://job-boards.greenhouse.io/sonypicturesimageworks/jobs/4363798003), Sonypicturesimageworks (Vancouver, British Columbia, Canada), via Company site
 - [VFX Artist Reviewer](https://himalayas.app/companies/lakshya-digital/jobs/vfx-artist-reviewer?utm_source=api), Lakshya Digital (United States), via Himalayas
 - [VFX Artist](https://himalayas.app/companies/goairship/jobs/vfx-artist?utm_source=api), Airship (United Kingdom), via Himalayas
 - [VFX Artist](https://himalayas.app/companies/streamline-studios/jobs/vfx-artist?utm_source=api), Streamline Studios (Malaysia), via Himalayas
@@ -76,6 +138,7 @@ Updated 2026-12-30: 303 open, 0 new
 - [Artiste Technique sénior/Senior Technical Artist- (Remote Montreal) Temps plein](https://himalayas.app/companies/game-on/jobs/artiste-technique-senior-senior-technical-artist-remote-montreal-temps-plein?utm_source=api), Game On (Canada), via Himalayas
 - [Technical Artist](https://himalayas.app/companies/streamline-studios/jobs/technical-artist-1310212784?utm_source=api), Streamline Studios (Malaysia), via Himalayas
 - [Pipeline TD](https://himalayas.app/companies/ghost-vfx/jobs/pipeline-td?utm_source=api), Ghost VFX (India), via Himalayas
+- [2D Animator (Spine)](https://himalayas.app/companies/optiplay/jobs/2d-animator-spine?utm_source=api), Optiplay (Poland), via Himalayas
 - [Animator](https://himalayas.app/companies/outcess/jobs/animator?utm_source=api), Outcess (Nigeria), via Himalayas
 - [U.S., Senior Nuke Compositor](https://himalayas.app/companies/zoic-studios/jobs/u-s-senior-nuke-compositor?utm_source=api), Zoic Studios (United States), via Himalayas
 - [Compositing Artist](https://himalayas.app/companies/infomediji/jobs/compositing-artist?utm_source=api), Infomediji (Georgia), via Himalayas
@@ -142,7 +205,6 @@ Updated 2026-12-30: 303 open, 0 new
 - [Senior Technical Artist](https://himalayas.app/companies/netflix/jobs/senior-technical-artist?utm_source=api), Netflix (United States), via Himalayas
 - [Senior Technical Animator](https://himalayas.app/companies/triarts-games/jobs/senior-technical-animator?utm_source=api), TriArts Games (Israel), via Himalayas
 - [2D UI Motion Designer / Spine Animator](https://himalayas.app/companies/ilogos-game-studios/jobs/2d-ui-motion-designer-spine-animator?utm_source=api), iLogos Game Studios (Worldwide), via Himalayas
-- [2D Animator (Spine)](https://himalayas.app/companies/optiplay/jobs/2d-animator-spine?utm_source=api), Optiplay (Poland), via Himalayas
 - [Senior Gameplay Animator](https://himalayas.app/companies/astrid-entertainment/jobs/senior-gameplay-animator?utm_source=api), Astrid Entertainment (Anguilla, Antigua and Barbuda, Aruba, Bahamas, Barbados, Belize, Bermuda, Bonaire, Sint Eustatius and Saba, Canada, Cayman Islands, Costa Rica, Cuba, Curaçao, Dominica, Dominican Republic, El Salvador, Greenland, Grenada, Guadeloupe, Guatemala, Haiti, Honduras, Jamaica, Martinique, Mexico, Montserrat, Nicaragua, Panama, Puerto Rico, Saint Barthélemy, Saint Kitts and Nevis, Saint Lucia, Saint Martin (French part), Saint Pierre and Miquelon, Saint Vincent and the Grenadines, Sint Maarten (Dutch part), Trinidad and Tobago, Turks and Caicos Islands, United Kingdom, United States, United States Minor Outlying Islands, Virgin Islands, British, Virgin Islands, U.S.), via Himalayas
 - [Lead Animator](https://himalayas.app/companies/companion-group-ltd/jobs/lead-animator?utm_source=api), Companion Group Ltd (Germany), via Himalayas
 - [Spine 2D Animator for Real Money Slot Games Provider](https://himalayas.app/companies/recruitpro/jobs/spine-2d-animator-for-real-money-slot-games-provider?utm_source=api), RecruitPro (Ukraine), via Himalayas
@@ -165,7 +227,6 @@ Updated 2026-12-30: 303 open, 0 new
 - [FX TD - Short Term](https://himalayas.app/companies/framestore/jobs/fx-td-short-term?utm_source=api), Framestore (Australia), via Himalayas
 - [FX Artist](https://himalayas.app/companies/pitch-black-creative-canada-inc/jobs/fx-artist?utm_source=api), Pitch Black Creative Canada Inc. (Canada), via Himalayas
 - [Technical Artist](https://himalayas.app/companies/keywords-studios-plc/jobs/technical-artist?utm_source=api), Keywords Studios Plc (Japan), via Himalayas
-- [Lead Technical Artist (Real-Time Games | Art & Engineering) Europe](https://himalayas.app/companies/beffio/jobs/lead-technical-artist-real-time-games-art-engineering-europe?utm_source=api), Beffio (Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Faroe Islands, Finland, France, Germany, Gibraltar, Greece, Guernsey, Holy See (Vatican City State), Hungary, Iceland, Ireland, Isle of Man, Italy, Jersey, Kosovo, Latvia, Liechtenstein, Lithuania, Luxembourg, Malta, Moldova, Monaco, Montenegro, Netherlands, North Macedonia, Norway, Poland, Portugal, Romania, San Marino, Serbia, Slovakia, Slovenia, Spain, Svalbard and Jan Mayen, Sweden, Switzerland, Ukraine, United Kingdom, Åland Islands), via Himalayas
 - [Digital Matte Painting](https://himalayas.app/companies/fusefx/jobs/digital-matte-painting?utm_source=api), FuseFX (India), via Himalayas
 - [Groom Artist](https://himalayas.app/companies/goairship/jobs/groom-artist?utm_source=api), Airship (United Kingdom), via Himalayas
 - [Technical Artist](https://himalayas.app/companies/goairship/jobs/technical-artist?utm_source=api), Airship (United Kingdom), via Himalayas
@@ -187,18 +248,22 @@ Updated 2026-12-30: 303 open, 0 new
 - [3D Character Animator (Contract)](https://www.awn.com/news/awn-jobs-roundup-december-24-11-animation-and-vfx-openings-worldwide), BlushCrunch Studio (listed by AWN) (United States), via CGVFXAI team
 - [Senior Creature / Rigging Artist](https://www.awn.com/news/awn-studio-jobs-roundup-december-11-88-animation-and-vfx-openings-worldwide), Barnstorm VFX (listed by AWN) (Montreal, remote), via CGVFXAI team
 
-## Post Production Remote Jobs
+## Post Production Jobs
 
+- NEW: [Motion Graphics Art Intern - Summer 2027](https://www.riotgames.com/en/work-with-us/job/8356815?gh_jid=8356815), Riotgames (Los Angeles, USA), via Company site
+- NEW: [Motion Graphics Artist (Contract)  - Unpublished R&D Product](https://www.riotgames.com/en/work-with-us/job/8403098?gh_jid=8403098), Riotgames (Guangzhou, China), via Company site
+- NEW: [Sound Designer – Unpublished R&D Product (Contract)](https://www.riotgames.com/en/work-with-us/job/8187444?gh_jid=8187444), Riotgames (Guangzhou, China), via Company site
+- NEW: [Senior Motion Designer](https://job-boards.greenhouse.io/scopely/jobs/5428967008?gh_jid=5428967008), Scopely (ES - Barcelona, Spain), via Company site
 - [Freelance Motion Designer](https://jobicy.com/jobs/172129-freelance-motion-designer), HUSH (USA), via Jobicy
 - [Visual and Motion Designer](https://jobicy.com/jobs/171036-visual-and-motion-designer), Consensys (EMEA,  LATAM,  Canada,  USA), via Jobicy
 - [Video Editor](https://remoteOK.com/remote-jobs/remote-video-editor-awe-inspired-1139436), Awe Inspired (Not stated), via Remote OK
-- [NEW YORK - Motion Graphics Artist](https://himalayas.app/companies/barnstorm-vfx/jobs/new-york-motion-graphics-artist?utm_source=api), Barnstorm VFX (United States), via Himalayas
 - [Senior Post Production Producer](https://himalayas.app/companies/indg/jobs/senior-post-production-producer?utm_source=api), INDG (Netherlands), via Himalayas
 - [Visual and Motion Designer / Marketing Designer (Contract )](https://himalayas.app/companies/ares-interactive/jobs/visual-and-motion-designer-marketing-designer-contract?utm_source=api), Ares Interactive (Germany), via Himalayas
 - [Designer & Motion Designer – Temporary Worker](https://himalayas.app/companies/dentsu-international/jobs/designer-motion-designer-temporary-worker?utm_source=api), dentsu international (United States), via Himalayas
 - [3D Motion Graphics Artist - Junior](https://himalayas.app/companies/negativ-design/jobs/3d-motion-graphics-artist-junior?utm_source=api), Negativ Design (United States), via Himalayas
 - [2D UI Motion Designer (Game)](https://himalayas.app/companies/ilogos-game-studios/jobs/2d-ui-motion-designer-game?utm_source=api), iLogos Game Studios (Worldwide), via Himalayas
 - [Senior Motion Designer](https://himalayas.app/companies/novra/jobs/senior-motion-designer?utm_source=api), Novra (Albania, Andorra, Anguilla, Antigua and Barbuda, Argentina, Armenia, Aruba, Austria, Azerbaijan, Bahamas, Bahrain, Barbados, Belarus, Belgium, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Bosnia and Herzegovina, Brazil, Bulgaria, Canada, Cayman Islands, Chile, Colombia, Costa Rica, Croatia, Cuba, Curaçao, Cyprus, Czechia, Denmark, Dominica, Dominican Republic, Ecuador, El Salvador, Estonia, Falkland Islands (Malvinas), Faroe Islands, Finland, France, French Guiana, Georgia, Germany, Gibraltar, Greece, Greenland, Grenada, Guadeloupe, Guatemala, Guernsey, Guyana, Haiti, Holy See (Vatican City State), Honduras, Hungary, Iceland, Iraq, Ireland, Isle of Man, Israel, Italy, Jamaica, Jersey, Jordan, Kosovo, Kuwait, Latvia, Lebanon, Liechtenstein, Lithuania, Luxembourg, Malta, Martinique, Mexico, Moldova, Monaco, Montenegro, Montserrat, Netherlands, Nicaragua, North Macedonia, Norway, Oman, Palestine, State of, Panama, Paraguay, Peru, Poland, Portugal, Puerto Rico, Qatar, Romania, Russian Federation, Saint Barthélemy, Saint Kitts and Nevis, Saint Lucia, Saint Martin (French part), Saint Pierre and Miquelon, Saint Vincent and the Grenadines, San Marino, Saudi Arabia, Serbia, Sint Maarten (Dutch part), Slovakia, Slovenia, South Africa, Spain, Suriname, Svalbard and Jan Mayen, Sweden, Switzerland, Syrian Arab Republic, Trinidad and Tobago, Turkey, Turks and Caicos Islands, Ukraine, United Arab Emirates, United Kingdom, United States, United States Minor Outlying Islands, Uruguay, Venezuela, Virgin Islands, British, Virgin Islands, U.S., Yemen, Åland Islands), via Himalayas
+- [Sr. Motion Designer](https://himalayas.app/companies/vibrant-emotional-health/jobs/sr-motion-designer?utm_source=api), Vibrant Emotional Health (United States), via Himalayas
 - [Freelance Marketing Artists: Video Ad Producers, Motion Graphics Designers,,Vi](https://himalayas.app/companies/tamatem/jobs/freelance-marketing-artists-video-ad-producers-motion-graphics-designers-vi?utm_source=api), Tamatem (Jordan), via Himalayas
 - [Photo and Video editor](https://himalayas.app/companies/remote-va/jobs/photo-and-video-editor?utm_source=api), Remote VA (Philippines), via Himalayas
 - [Video Editor (Freelance), Simplicissimus & fern](https://himalayas.app/companies/electrify-video-partners/jobs/video-editor-freelance-simplicissimus-fern?utm_source=api), Electrify Video Partners (France, Germany), via Himalayas
@@ -287,7 +352,6 @@ Updated 2026-12-30: 303 open, 0 new
 - [Mid- or Senior-Level Motion Graphics Designer (Healthcare/Corporate, strong typo](https://himalayas.app/companies/authentica-media/jobs/mid-or-senior-level-motion-graphics-designer-healthcare-corporate-strong-typo?utm_source=api), Authentica Media (Argentina, Brazil, Canada, Chile, Colombia, Costa Rica, Mexico, Peru, United Kingdom, United States, Venezuela), via Himalayas
 - [Technical Motion Designer](https://himalayas.app/companies/newfangled-studios/jobs/technical-motion-designer-9864842543?utm_source=api), Newfangled Studios (Canada, United States), via Himalayas
 - [Senior Motion Designer](https://himalayas.app/companies/clever-recruiting/jobs/senior-motion-designer?utm_source=api), Clever Recruiting (Germany), via Himalayas
-- [Sr. Motion Designer](https://himalayas.app/companies/vibrant-emotional-health/jobs/sr-motion-designer?utm_source=api), Vibrant Emotional Health (United States), via Himalayas
 - [Motion Graphics Editor](https://himalayas.app/companies/highscale/jobs/motion-graphics-editor?utm_source=api), HIGHSCALE (Philippines), via Himalayas
 - [Graphic & Motion Designer - Ads](https://himalayas.app/companies/emf-media/jobs/graphic-motion-designer-ads?utm_source=api), EMF Media (France), via Himalayas
 - [Production/Post Production Specialists](https://himalayas.app/companies/lifted-an-upwork-company/jobs/production-post-production-specialists-2653803998?utm_source=api), Lifted (an Upwork Company) (Canada), via Himalayas
@@ -308,8 +372,16 @@ Updated 2026-12-30: 303 open, 0 new
 - [Motion Designer](https://weworkremotely.com/remote-jobs/garden3d-motion-designer?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs), garden3d (Anywhere in the World), via We Work Remotely
 - [Audio Engineering (Freelance)](https://jobs.ashbyhq.com/ElevenLabs/4389da7f-b5c9-4660-aaf2-d097f4caba07), Elevenlabs (London), via Company site
 
-## Production Support Remote Jobs
+## Production Support Jobs
 
+- NEW: [Content Producer (Contract)](https://www.riotgames.com/en/work-with-us/job/8334513?gh_jid=8334513), Riotgames (Shanghai, China), via Company site
+- NEW: [Recruiter II - R&D & Tech Talent Acquisition (Games)](https://www.riotgames.com/en/work-with-us/job/8461106?gh_jid=8461106), Riotgames (Los Angeles, USA), via Company site
+- NEW: [Executive Producer - Pikmin Bloom | エグゼクティブプロデューサー - ピクミンブルーム](https://job-boards.greenhouse.io/scopely/jobs/5413578008?gh_jid=5413578008), Scopely (JP - Tokyo, Japan), via Company site
+- NEW: [Producer](https://job-boards.greenhouse.io/scopely/jobs/5476581008?gh_jid=5476581008), Scopely (US - United States), via Company site
+- NEW: [Producer - Stumble Guys!](https://job-boards.greenhouse.io/scopely/jobs/5506238008?gh_jid=5506238008), Scopely (GB - Dundee, United Kingdom), via Company site
+- NEW: [Producer - Stumble Guys!](https://job-boards.greenhouse.io/scopely/jobs/5506383008?gh_jid=5506383008), Scopely (ES - Barcelona, Spain), via Company site
+- NEW: [Senior Producer - Unannounced Project](https://job-boards.greenhouse.io/scopely/jobs/5511246008?gh_jid=5511246008), Scopely (ES - Barcelona, Spain), via Company site
+- NEW: [Senior Producer - Unannounced Project](https://job-boards.greenhouse.io/scopely/jobs/5441215008?gh_jid=5441215008), Scopely (US - United States), via Company site
 - [Producer](https://jobicy.com/jobs/170968-producer), Scopely (USA), via Jobicy
 - [Freelance: VFX Producers - New York](https://himalayas.app/companies/framestore/jobs/freelance-vfx-producers-new-york?utm_source=api), Framestore (United States), via Himalayas
 - [VFX Producer](https://himalayas.app/companies/pitch-black-creative-canada-inc/jobs/vfx-producer?utm_source=api), Pitch Black Creative Canada Inc. (United Kingdom), via Himalayas
