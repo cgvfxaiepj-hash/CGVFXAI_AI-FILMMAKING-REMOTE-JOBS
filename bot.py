@@ -318,7 +318,7 @@ fetch("https://{code}.goatcounter.com/counter/TOTAL.json").then(function(r){{ret
         items = [j for j in jobs if j["section"] == key]
         nav += f'<a href="#{key}">{e(title.replace(" Jobs", ""))} ({len(items)})</a>'
         cards = "".join(
-            f'<a class="job" data-mode="{j["mode"]}" href="{e(j["url"])}" target="_blank" rel="noopener">'
+            f'<a class="job" data-mode="{j["mode"]}" data-s="{e(j["where"])}" href="{e(j["url"])}" target="_blank" rel="noopener">'
             f'{"<mark>NEW</mark> " if j["url"] not in seen else ""}<b>{e(j["title"])}</b>'
             f'{" <em>On-site</em>" if j["mode"] == "onsite" else " <em>Remote</em>"}'
             f'<small>{e(j["company"])} · {e(short(j["where"]))} · via {e(j["source"])}</small></a>'
@@ -370,16 +370,28 @@ em{{font-size:.75rem;color:#5b0aa0;margin-left:6px}}
 <p style="text-align:center;font-size:.75rem;opacity:.75;margin:0 12px 12px"><b>DISCLAIMER</b><br>CGVFXAI EDUCATION AND PRODUCTION JOBS IS A FREE SERVICE FOR THE INDUSTRY. KINDLY BE AWARE OF ANY FRAUDS IN THIS NAME.</p>
 {tabs}
 <nav>{nav}</nav>
-<input id="q" type="search" placeholder="Search job, company or country" aria-label="Search jobs">
+<input id="q" type="search" placeholder="Search anything: job, company, country" aria-label="Search jobs">
 {visits}
+<p id="found" style="text-align:center;font-weight:bold"></p>
 <p><small>Check eligibility on the original listing. Never pay to apply.</small></p>
 {body}
 <script>
 var mode="",box=document.getElementById("q");
 function show(){{
-var q=box.value.toLowerCase();
-document.querySelectorAll(".job").forEach(function(a){{
-a.hidden=a.textContent.toLowerCase().indexOf(q)<0||(mode!==""&&a.dataset.mode!==mode)}});
+var words=box.value.toLowerCase().split(/\\s+/).filter(Boolean),found=0,any=false;
+function hit(t){{t=t.toLowerCase();return words.every(function(w){{return t.indexOf(w)>=0}})}}
+document.querySelectorAll("section,footer").forEach(function(sec){{
+var h=sec.querySelector("h2"),whole=!!(words.length&&h&&hit(h.textContent));
+var jobs=sec.querySelectorAll(".job"),rows=sec.querySelectorAll(".row"),n=0;
+jobs.forEach(function(a){{
+a.hidden=!(whole||hit(a.textContent+" "+a.dataset.s))||(mode!==""&&a.dataset.mode!==mode);
+if(!a.hidden)n++}});
+found+=n;
+rows.forEach(function(r){{r.hidden=!(whole||hit(r.textContent));if(!r.hidden)n++}});
+sec.hidden=words.length>0&&!whole&&!(jobs.length||rows.length?n:hit(sec.textContent));
+if(!sec.hidden)any=true;
+}});
+document.getElementById("found").textContent=words.length?(found?"Matching jobs: "+found:any?"":"Nothing found"):"";
 }}
 box.addEventListener("input",show);
 document.querySelectorAll("button").forEach(function(b){{b.addEventListener("click",function(){{
