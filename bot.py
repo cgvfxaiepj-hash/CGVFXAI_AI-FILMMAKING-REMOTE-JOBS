@@ -297,6 +297,7 @@ em{{font-size:.75rem;color:#5b0aa0;margin-left:6px}}
 </style></head><body>
 <img src="logo.png" alt="CGVFXAI logo">
 <h1>{NAME}</h1>
+<p style="text-align:center;font-size:.75rem;opacity:.75;margin:0 12px 12px"><b>Disclaimer:</b> Jobs are collected from public sources and are not verified by CGVFXAI. Please check the details on the original site before applying. Never pay anyone to get a job.</p>
 {tabs}
 <nav>{nav}</nav>
 <input id="q" type="search" placeholder="Search job, company or country" aria-label="Search jobs">
