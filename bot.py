@@ -268,8 +268,11 @@ fetch("https://{code}.goatcounter.com/counter/TOTAL.json").then(function(r){{ret
             for j in items) or "<p><small>No openings found today.</small></p>"
         body += f'<section id="{key}"><h2>{e(title)}</h2>{cards}</section>'
     nav += '<a href="#featured">Featured</a>'
-    body += ('<section id="featured"><h2>Featured</h2><p>To get featured in the community reach out to '
-             '<a href="mailto:cgvfxaiepj@gmail.com">cgvfxaiepj@gmail.com</a></p></section>')
+    body += ('<section id="featured"><h2>Featured</h2>'
+             '<p>This Feature is only for CGVFXAI Industry people. Per month charges will be $10 '
+             'and Yearly Charges will be $100. Get noticed with top recruiters.</p>'
+             '<p>Reach out <a href="mailto:cgvfxaiepj@gmail.com">cgvfxaiepj@gmail.com</a></p>'
+             '<p><b>Get your profile and work visible.</b></p></section>')
     with open("index.html", "w", encoding="utf-8") as f:
         f.write(f"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8">
@@ -297,7 +300,7 @@ em{{font-size:.75rem;color:#5b0aa0;margin-left:6px}}
 </style></head><body>
 <img src="logo.png" alt="CGVFXAI logo">
 <h1>{NAME}</h1>
-<p style="text-align:center;font-size:.75rem;opacity:.75;margin:0 12px 12px"><b>Disclaimer:</b> Jobs are collected from public sources and are not verified by CGVFXAI. Please check the details on the original site before applying. Never pay anyone to get a job.</p>
+<p style="text-align:center;font-size:.75rem;opacity:.75;margin:0 12px 12px"><b>DISCLAIMER</b><br>CGVFXAI EDUCATION AND PRODUCTION JOBS IS A FREE SERVICE FOR THE INDUSTRY. KINDLY BE AWARE OF ANY FRAUDS IN THIS NAME.</p>
 {tabs}
 <nav>{nav}</nav>
 <input id="q" type="search" placeholder="Search job, company or country" aria-label="Search jobs">
