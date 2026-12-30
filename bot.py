@@ -313,7 +313,7 @@ fetch("https://{code}.goatcounter.com/counter/TOTAL.json").then(function(r){{ret
     tabs = (f'<div class="tabs"><button class="on" data-f="">All ({len(jobs)})</button>'
             f'<button data-f="remote">Remote ({remote})</button>'
             f'<button data-f="onsite">On-site ({len(jobs) - remote})</button></div>')
-    nav, body = "", ""
+    nav, body = "", f'<p style="text-align:center"><b>Total job openings: {len(jobs)}</b></p>'
     for key, title in SECTIONS:
         items = [j for j in jobs if j["section"] == key]
         nav += f'<a href="#{key}">{e(title.replace(" Jobs", ""))} ({len(items)})</a>'
@@ -323,14 +323,17 @@ fetch("https://{code}.goatcounter.com/counter/TOTAL.json").then(function(r){{ret
             f'{" <em>On-site</em>" if j["mode"] == "onsite" else " <em>Remote</em>"}'
             f'<small>{e(j["company"])} · {e(short(j["where"]))} · via {e(j["source"])}</small></a>'
             for j in items) or "<p><small>No openings found today.</small></p>"
-        body += f'<section id="{key}"><h2>{e(title)}</h2>{cards}</section>'
-    nav += '<a href="#featured">Featured</a><a href="#dashboard">Dashboard</a>'
+        body += f'<section id="{key}"><h2>{e(title)} (Total: {len(items)})</h2>{cards}</section>'
+    nav += '<a href="#featured">Featured</a><a href="#dashboard">Jobs Country Dashboard</a>'
     body += ('<section id="featured"><h2>Featured</h2>'
              '<p>This Feature is only for CGVFXAI Industry people. Per month charges will be $10 '
              'and Yearly Charges will be $100. Get noticed with top recruiters.</p>'
              '<p>Reach out <a href="mailto:cgvfxaiepj@gmail.com">cgvfxaiepj@gmail.com</a></p>'
              '<p><b>Get your profile and work visible.</b></p></section>')
-    body += f'<section id="dashboard"><h2>Openings by Country</h2>{dashboard(jobs)}</section>'
+    body += (f'<section id="dashboard"><h2>Jobs Country Dashboard</h2>'
+             f'<p><b>Total openings: {len(jobs)}</b> ({remote} remote, {len(jobs) - remote} on-site)</p>'
+             f'{dashboard(jobs)}<small>A job open in two or three countries counts under each, '
+             f'so the rows can add up to more than the total.</small></section>')
     with open("index.html", "w", encoding="utf-8") as f:
         f.write(f"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8">
