@@ -35,9 +35,15 @@ STUDIO = rx(r"(\bvfx\b|visual effects|(technical|environment|character|prop) art
 NOT_FILM = rx(r"(insurance|manufactur|warehouse|plant|sales|clinical|software|developer|marketing)")
 
 
+# Same words, different industries (IT systems, hair salons, insurance, building design).
+WRONG_FIELD = rx(r"(workday|coupa|licensed colorist|salon|sally beauty|insurance|commercial lines|\bbim\b|revit|mechanical"
+                 r"|electrical|\btutor\b|infrastructure|product manag|production support|voice artist)")
+
 # Companies whose whole business is AI video: their creative roles count as AI jobs.
 def section_for(j, ai_company=False):
     t, both = j["title"], j["title"] + " " + j["company"]
+    if WRONG_FIELD.search(both):
+        return None
     if (AI.search(t) or ai_company) and FILM.search(t) and not NOT_AI_ROLE.search(t):
         return "ai"
     if not NOT_FILM.search(t):
