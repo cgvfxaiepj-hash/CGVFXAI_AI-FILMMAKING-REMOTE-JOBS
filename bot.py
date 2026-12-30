@@ -6,13 +6,15 @@ from datetime import date
 # Company career boards. Add or remove slugs (the last part of the careers-page URL).
 ASHBY = ["runway", "pika", "openart", "synthesia", "elevenlabs"]
 GREENHOUSE = ["heygen"]
+STUDIO_BOARDS = ["riotgames", "epicgames", "scopely", "roblox", "bungie", "insomniac", "naughtydog",
+                 "digitaldomain", "scanlinevfx", "framestore", "dneg", "sonypicturesimageworks"]
 
 def rx(pattern):
     return re.compile(pattern, re.I)
 
 
-SECTIONS = [("ai", "AI Remote Jobs"), ("3d", "3D & VFX Remote Jobs"),
-            ("post", "Post Production Remote Jobs"), ("production", "Production Support Remote Jobs")]
+SECTIONS = [("ai", "AI Jobs"), ("3d", "3D & VFX Jobs"),
+            ("post", "Post Production Jobs"), ("production", "Production Support Jobs")]
 
 AI = rx(r"\b(ai|a\.i\.|gen ?ai|generative)\b")
 FILM = rx(r"(film|video|cinemat|animat|vfx|motion|storyboard|director|editor|artist|producer|creator)")
@@ -70,7 +72,8 @@ def manual_jobs():
         section = (r.get("section") or "").strip().lower()
         url = (r.get("link") or "").strip()
         if section in dict(SECTIONS) and url.startswith("https://") and r.get("title"):
-            j = job(r["title"], r.get("company"), r.get("location"), url, "CGVFXAI team")
+            mode = "onsite" if (r.get("mode") or "").strip().lower() in ("onsite", "on-site", "hybrid") else "remote"
+            j = job(r["title"], r.get("company"), r.get("location"), url, "CGVFXAI team", mode)
             out.append(dict(j, section=section))
     return out
 
@@ -81,9 +84,9 @@ def get(url):
         return json.load(r)
 
 
-def job(title, company, where, url, source):
+def job(title, company, where, url, source, mode="remote"):
     return {"title": html.unescape(title or "").strip(), "company": html.unescape(company or ""),
-            "where": where or "Not stated", "url": url or "", "source": source}
+            "where": where or "Not stated", "url": url or "", "source": source, "mode": mode}
 
 
 def jobicy():
@@ -156,8 +159,9 @@ def workingnomads():
 
 def ashby(slug):
     data = get("https://api.ashbyhq.com/posting-api/job-board/" + slug)
-    return [job(j["title"], slug.title(), j.get("location"), j.get("jobUrl"), "Company site")
-            for j in data.get("jobs", []) if j.get("isRemote") and j.get("workplaceType") not in ("OnSite", "Hybrid")]
+    return [job(j["title"], slug.title(), j.get("location"), j.get("jobUrl"), "Company site",
+                "remote" if j.get("isRemote") and j.get("workplaceType") not in ("OnSite", "Hybrid") else "onsite")
+            for j in data.get("jobs", [])]
 
 
 def greenhouse(slug):
@@ -165,8 +169,28 @@ def greenhouse(slug):
     out = []
     for j in data.get("jobs", []):
         where = (j.get("location") or {}).get("name", "")
-        if "remote" in where.lower():
-            out.append(job(j["title"], slug.title(), where, j.get("absolute_url"), "Company site"))
+        out.append(job(j["title"], slug.title(), where, j.get("absolute_url"), "Company site",
+                       "remote" if "remote" in where.lower() else "onsite"))
+    return out
+
+
+# Jobs posted by recruiters: a published Google Sheet tab holding approved rows only.
+def recruiter_jobs():
+    sheet = os.getenv("JOBS_SHEET_CSV")
+    if not sheet:
+        return []
+    with urllib.request.urlopen(sheet, timeout=30) as r:
+        text = r.read().decode("utf-8-sig")
+    names = {"ai": "ai", "3d & vfx": "3d", "post production": "post", "production support": "production"}
+    out = []
+    for row in csv.DictReader(text.splitlines()):
+        r = {(k or "").strip().lower(): (v or "").strip() for k, v in row.items()}
+        section = names.get(r.get("section", "").lower())
+        url = r.get("apply link", "")
+        if section and url.startswith("https://") and r.get("job title"):
+            mode = "remote" if r.get("work type", "").lower() == "remote" else "onsite"
+            j = job(r["job title"], r.get("company"), r.get("location"), url, "Recruiter", mode)
+            out.append(dict(j, section=section))
     return out
 
 
@@ -191,6 +215,21 @@ def collect():
         except Exception as e:
             print(f"{name} failed: {e}", file=sys.stderr)
             failed.append(name)
+    try:
+        for j in recruiter_jobs():
+            jobs[j["url"]] = j
+    except Exception as e:
+        print(f"Recruiter sheet failed: {e}", file=sys.stderr)
+    # Studio boards to try. A missing board is skipped.
+    for slug in STUDIO_BOARDS:
+        try:
+            for j in greenhouse(slug):
+                section = section_for(j)
+                if section and j["url"].startswith("https://"):
+                    jobs[j["url"]] = dict(j, section=section)
+            print(f"Studio board OK: {slug}")
+        except Exception:
+            print(f"Studio board not found: {slug}")
     for j in manual_jobs():
         jobs[j["url"]] = j
     return list(jobs.values()), failed, len(sources)
@@ -226,13 +265,33 @@ def short(text):
 
 def web_page(jobs, seen, head):
     e = html.escape
+    try:
+        with open("site.json", encoding="utf-8") as f:
+            site = json.load(f)
+    except (OSError, ValueError):
+        site = {}
+    form = site.get("post_job_form", "")
+    post = (f'<a class="post" href="{e(form)}" target="_blank" rel="noopener">Recruiters: Post a Job</a>'
+            if form.startswith("https://") else "")
+    code = re.sub(r"[^a-z0-9-]", "", site.get("goatcounter_code", "").lower())
+    counter = (f'''<p id="visits" style="text-align:center"></p>
+<script data-goatcounter="https://{code}.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+<script>
+fetch("https://{code}.goatcounter.com/counter/TOTAL.json").then(function(r){{return r.json()}})
+.then(function(d){{document.getElementById("visits").textContent="Total visits: "+d.count}}).catch(function(){{}});
+</script>''' if code else "")
+    remote = sum(j["mode"] == "remote" for j in jobs)
+    tabs = (f'<div class="tabs"><button class="on" data-f="">All ({len(jobs)})</button>'
+            f'<button data-f="remote">Remote ({remote})</button>'
+            f'<button data-f="onsite">On-site ({len(jobs) - remote})</button></div>')
     nav, body = "", ""
     for key, title in SECTIONS:
         items = [j for j in jobs if j["section"] == key]
-        nav += f'<a href="#{key}">{e(title.replace(" Remote Jobs", ""))} ({len(items)})</a>'
+        nav += f'<a href="#{key}">{e(title.replace(" Jobs", ""))} ({len(items)})</a>'
         cards = "".join(
-            f'<a class="job" href="{e(j["url"])}" target="_blank" rel="noopener">'
+            f'<a class="job" data-mode="{j["mode"]}" href="{e(j["url"])}" target="_blank" rel="noopener">'
             f'{"<mark>NEW</mark> " if j["url"] not in seen else ""}<b>{e(j["title"])}</b>'
+            f'{" <em>On-site</em>" if j["mode"] == "onsite" else " <em>Remote</em>"}'
             f'<small>{e(j["company"])} · {e(short(j["where"]))} · via {e(j["source"])}</small></a>'
             for j in items) or "<p><small>No openings found today.</small></p>"
         body += f'<section id="{key}"><h2>{e(title)}</h2>{cards}</section>'
@@ -243,7 +302,7 @@ def web_page(jobs, seen, head):
 <title>{NAME}</title>
 <link rel="icon" href="logo.png">
 <meta property="og:title" content="{NAME}">
-<meta property="og:description" content="AI, 3D, VFX, post and production remote jobs">
+<meta property="og:description" content="AI, 3D, VFX, post and production jobs, remote and on-site">
 <meta property="og:image" content="{SITE}logo.png">
 <style>
 body{{font-family:system-ui,sans-serif;max-width:640px;margin:auto;padding:16px;background:#fff;color:#111}}
@@ -255,21 +314,37 @@ nav a{{border:2px solid #f4520d;border-radius:20px;padding:6px 12px;color:#111;t
 input{{box-sizing:border-box;width:100%;padding:12px;margin-top:14px;border:1px solid #bbb;border-radius:10px;font-size:1rem}}
 .job{{display:block;border:1px solid #ddd;border-left:4px solid #f4520d;border-radius:10px;padding:12px;margin:10px 0;color:inherit;text-decoration:none}}
 small{{display:block;color:#555;margin-top:4px}}
+.tabs{{display:flex;gap:8px;margin:12px 0}}
+button{{flex:1;padding:10px;border:2px solid #0b4fb3;border-radius:10px;background:#fff;color:#0b4fb3;font-size:.95rem}}
+button.on{{background:#0b4fb3;color:#fff}}
+.post{{display:block;text-align:center;background:#f4520d;color:#fff;padding:12px;border-radius:10px;text-decoration:none;font-weight:bold}}
+em{{font-size:.75rem;color:#5b0aa0;margin-left:6px}}
 [hidden]{{display:none!important}}
 </style></head><body>
 <img src="logo.png" alt="CGVFXAI logo">
 <h1>{NAME}</h1>
 <p style="text-align:center"><small>{e(head)}</small></p>
+{post}
+{tabs}
 <nav>{nav}</nav>
 <input id="q" type="search" placeholder="Search job, company or country" aria-label="Search jobs">
 <p><small>Check eligibility on the original listing. Never pay to apply.</small></p>
 {body}
 <script>
-document.getElementById("q").addEventListener("input",function(){{
-var q=this.value.toLowerCase();
-document.querySelectorAll(".job").forEach(function(a){{a.hidden=a.textContent.toLowerCase().indexOf(q)<0}});
-}});
+var mode="",box=document.getElementById("q");
+function show(){{
+var q=box.value.toLowerCase();
+document.querySelectorAll(".job").forEach(function(a){{
+a.hidden=a.textContent.toLowerCase().indexOf(q)<0||(mode!==""&&a.dataset.mode!==mode)}});
+}}
+box.addEventListener("input",show);
+document.querySelectorAll("button").forEach(function(b){{b.addEventListener("click",function(){{
+mode=b.dataset.f;
+document.querySelectorAll("button").forEach(function(x){{x.className=x===b?"on":""}});
+show();
+}})}});
 </script>
+{counter}
 </body></html>""")
 
 
