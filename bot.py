@@ -334,6 +334,7 @@ fetch("https://{code}.goatcounter.com/counter/TOTAL.json").then(function(r){{ret
              f'<p><b>Total openings: {len(jobs)}</b> ({remote} remote, {len(jobs) - remote} on-site)</p>'
              f'{dashboard(jobs)}<small>A job open in two or three countries counts under each, '
              f'so the rows can add up to more than the total.</small></section>')
+    body += ('<footer><p><b>Sources and Credits</b></p><small>With thanks to <a href="https://himalayas.app" target="_blank" rel="noopener">Himalayas</a>, <a href="https://jobicy.com" target="_blank" rel="noopener">Jobicy</a>, <a href="https://remoteok.com" target="_blank" rel="noopener">Remote OK</a>, <a href="https://weworkremotely.com" target="_blank" rel="noopener">We Work Remotely</a>, <a href="https://remotive.com" target="_blank" rel="noopener">Remotive</a>, <a href="https://www.workingnomads.com" target="_blank" rel="noopener">Working Nomads</a>, and to the public career pages of the studios and AI companies listed. All job listings belong to their original publishers. CGVFXAI is not affiliated with or endorsed by them.</small></footer>')
     with open("index.html", "w", encoding="utf-8") as f:
         f.write(f"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8">
