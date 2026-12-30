@@ -246,12 +246,12 @@ def web_page(jobs, seen, head):
     except (OSError, ValueError):
         site = {}
     code = re.sub(r"[^a-z0-9-]", "", site.get("goatcounter_code", "").lower())
-    counter = (f'''<p id="visits" style="text-align:center"></p>
-<script data-goatcounter="https://{code}.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+    counter = (f'''<script data-goatcounter="https://{code}.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 <script>
 fetch("https://{code}.goatcounter.com/counter/TOTAL.json").then(function(r){{return r.json()}})
 .then(function(d){{document.getElementById("visits").textContent="Total visits: "+d.count}}).catch(function(){{}});
 </script>''' if code else "")
+    visits = '<p id="visits" style="text-align:center"></p>' if code else ""
     remote = sum(j["mode"] == "remote" for j in jobs)
     tabs = (f'<div class="tabs"><button class="on" data-f="">All ({len(jobs)})</button>'
             f'<button data-f="remote">Remote ({remote})</button>'
@@ -267,6 +267,9 @@ fetch("https://{code}.goatcounter.com/counter/TOTAL.json").then(function(r){{ret
             f'<small>{e(j["company"])} · {e(short(j["where"]))} · via {e(j["source"])}</small></a>'
             for j in items) or "<p><small>No openings found today.</small></p>"
         body += f'<section id="{key}"><h2>{e(title)}</h2>{cards}</section>'
+    nav += '<a href="#featured">Featured</a>'
+    body += ('<section id="featured"><h2>Featured</h2><p>To get featured in the community reach out to '
+             '<a href="mailto:cgvfxaiepj@gmail.com">cgvfxaiepj@gmail.com</a></p></section>')
     with open("index.html", "w", encoding="utf-8") as f:
         f.write(f"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8">
@@ -294,10 +297,10 @@ em{{font-size:.75rem;color:#5b0aa0;margin-left:6px}}
 </style></head><body>
 <img src="logo.png" alt="CGVFXAI logo">
 <h1>{NAME}</h1>
-<p style="text-align:center"><small>{e(head)}</small></p>
 {tabs}
 <nav>{nav}</nav>
 <input id="q" type="search" placeholder="Search job, company or country" aria-label="Search jobs">
+{visits}
 <p><small>Check eligibility on the original listing. Never pay to apply.</small></p>
 {body}
 <script>
