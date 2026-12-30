@@ -7,8 +7,22 @@ ASHBY = ["runway", "pika", "higgsfield", "openart"]
 GREENHOUSE = ["heygen"]
 
 AI = re.compile(r"\b(ai|a\.i\.|gen ?ai|generative)\b", re.I)
-FILM = re.compile(r"(film|video|cinemat|animat|vfx|motion|storyboard|director|editor|visual artist|creative producer)", re.I)
+FILM = re.compile(r"(film|video|cinemat|animat|vfx|motion|storyboard|director|editor|artist|producer|creator|creative|content)", re.I)
 SKIP = re.compile(r"(engineer|research|scientist|developer|sales|account executive|recruit|counsel|finance)", re.I)
+
+
+# Openings added by hand. They drop off the list after PICKS_UNTIL.
+PICKS_UNTIL = date(2027, 1, 31)
+PICKS = [
+    ("AI Film Director (Music Videos)", "First December Films", "Any country, freelance",
+     "https://1stdecember.com/careers/ai-film-director-music-videos"),
+    ("AI Animation and Cartoon Director", "First December Films", "Any country, freelance",
+     "https://1stdecember.com/careers/ai-animation-and-cartoon-director"),
+    ("AI Video Editor (Remote India)", "Company not named (Vertical Drama Jobs)", "India, contract",
+     "https://verticaldramajobs.com/jobs/early-VDJDEC0926OB9BH"),
+    ("AI Filmmaker, Cinematic Storytelling", "EverAI (via JobLeads)", "Listed in the United States",
+     "https://www.jobleads.com/us/job/remote-ai-filmmaker-cinematic-storytelling-generative-video--united-states--e1dd351d31a090d7a9d552ffb97b4dc68"),
+]
 
 
 def get(url):
@@ -73,6 +87,9 @@ def collect():
         except Exception as e:
             print(f"{name} failed: {e}", file=sys.stderr)
             failed.append(name)
+    if date.today() <= PICKS_UNTIL:
+        for title, company, where, url in PICKS:
+            jobs.setdefault(url, job(title, company, where, url, "hand-picked 30 Dec 2026"))
     return list(jobs.values()), failed, len(sources)
 
 
