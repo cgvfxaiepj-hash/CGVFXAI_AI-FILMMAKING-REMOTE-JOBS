@@ -303,12 +303,7 @@ def web_page(jobs, seen, head):
     except (OSError, ValueError):
         site = {}
     code = re.sub(r"[^a-z0-9-]", "", site.get("goatcounter_code", "").lower())
-    counter = (f'''<script data-goatcounter="https://{code}.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
-<script>
-fetch("https://{code}.goatcounter.com/counter/TOTAL.json").then(function(r){{return r.json()}})
-.then(function(d){{document.getElementById("visits").textContent="Total visits: "+d.count}}).catch(function(){{}});
-</script>''' if code else "")
-    visits = '<p id="visits" style="text-align:center"></p>' if code else ""
+    counter = (f'''<script data-goatcounter="https://{code}.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>''' if code else "")
     remote = sum(j["mode"] == "remote" for j in jobs)
     tabs = (f'<div class="tabs"><button class="on" data-f="">All ({len(jobs)})</button>'
             f'<button data-f="remote">Remote ({remote})</button>'
@@ -371,7 +366,6 @@ em{{font-size:.75rem;color:#5b0aa0;margin-left:6px}}
 {tabs}
 <nav>{nav}</nav>
 <input id="q" type="search" placeholder="Search anything: job, company, country" aria-label="Search jobs">
-{visits}
 <p id="found" style="text-align:center;font-weight:bold"></p>
 <p><small>Check eligibility on the original listing. Never pay to apply.</small></p>
 {body}
