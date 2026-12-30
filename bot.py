@@ -7,7 +7,7 @@ ASHBY = ["runway", "pika", "higgsfield", "openart"]
 GREENHOUSE = ["heygen"]
 
 AI = re.compile(r"\b(ai|a\.i\.|gen ?ai|generative)\b", re.I)
-FILM = re.compile(r"(film|video|cinemat|animat|vfx|motion|storyboard|director|editor|artist|producer|creator|creative|content)", re.I)
+FILM = re.compile(r"(film|video|cinemat|animat|vfx|motion|storyboard|director|editor|artist|producer|creator)", re.I)
 SKIP = re.compile(r"(engineer|research|scientist|developer|sales|account executive|recruit|counsel|finance)", re.I)
 
 
