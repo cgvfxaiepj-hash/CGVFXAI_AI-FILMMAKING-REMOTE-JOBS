@@ -207,7 +207,7 @@ def collect():
             print(f"Studio board not found: {slug}")
     for j in manual_jobs():
         jobs[j["url"]] = j
-    return list(jobs.values()), failed, len(sources)
+    return [j for j in jobs.values() if not gulf_only(j)], failed, len(sources)
 
 
 def telegram(text):
@@ -236,6 +236,63 @@ SITE = "https://cgvfxaiepj-hash.github.io/CGVFXAI_AI-FILMMAKING-REMOTE-JOBS/"
 
 def short(text):
     return text if len(text) <= 70 else text[:67] + "..."
+
+
+GULF = re.compile(r"saudi(?: arabia)?|qatar|kuwait|bahrain|\boman\b|united arab emirates|\buae\b|abu dhabi|"
+                  r"sharjah|riyadh|jeddah|dammam|doha|muscat|manama", re.I)
+
+COUNTRIES = """Albania|Algeria|Andorra|Angola|Argentina|Armenia|Australia|Austria|Azerbaijan|Bahamas|Bangladesh|
+Barbados|Belarus|Belgium|Belize|Benin|Bermuda|Bhutan|Bolivia|Bosnia and Herzegovina|Botswana|Brazil|Bulgaria|
+Cambodia|Cameroon|Canada|Cayman Islands|Chile|China|Colombia|Costa Rica|Croatia|Cuba|Cyprus|Czechia|Denmark|
+Dominican Republic|Ecuador|Egypt|El Salvador|Estonia|Ethiopia|Finland|France|Georgia|Germany|Ghana|Greece|
+Guatemala|Haiti|Honduras|Hong Kong|Hungary|Iceland|India|Indonesia|Iraq|Ireland|Israel|Italy|Jamaica|Japan|
+Jordan|Kazakhstan|Kenya|Kosovo|Latvia|Lebanon|Liechtenstein|Lithuania|Luxembourg|Madagascar|Malaysia|Malta|
+Mauritius|Mexico|Moldova|Monaco|Mongolia|Montenegro|Morocco|Mozambique|Myanmar|Namibia|Nepal|Netherlands|
+New Zealand|Nicaragua|Nigeria|North Macedonia|Norway|Pakistan|Panama|Paraguay|Peru|Philippines|Poland|Portugal|
+Puerto Rico|Romania|Russia|Rwanda|Senegal|Serbia|Singapore|Slovakia|Slovenia|South Africa|South Korea|Spain|
+Sri Lanka|Sweden|Switzerland|Taiwan|Tanzania|Thailand|Trinidad and Tobago|Tunisia|Turkey|Uganda|Ukraine|
+United Kingdom|United States|Uruguay|Uzbekistan|Venezuela|Vietnam|Zambia|Zimbabwe""".replace("\n", "").split("|")
+
+ALIASES = {
+    "United States": r"\busa?\b|u\.s\.|los angeles|san francisco|san mateo|palo alto|new york|seattle|burbank|culver city|santa monica|austin",
+    "United Kingdom": r"\buk\b|england|scotland|london",
+    "Canada": r"vancouver|montr[eé]al|toronto",
+    "South Korea": r"korea|seoul",
+}
+
+
+def countries(where):
+    text = re.sub(r"new mexico", "", where, flags=re.I)
+    found = [c for c in COUNTRIES if re.search(rf"\b{re.escape(c)}\b", text, re.I)
+             or (c in ALIASES and re.search(ALIASES[c], text, re.I))]
+    if "United States" in found and "Georgia" in found:
+        found.remove("Georgia")
+    if re.search(r"\bdubai\b", text, re.I):
+        found.append("UAE (Dubai)")
+    return found
+
+
+def gulf_only(j):
+    """True for a job located only in the Gulf, outside Dubai."""
+    where = j["where"]
+    return bool(GULF.search(where)) and not countries(GULF.sub("", where)) \
+        and not re.search(r"dubai|worldwide|anywhere|any country", where, re.I)
+
+
+def dashboard(jobs):
+    count = {}
+    for j in jobs:
+        found = countries(j["where"])
+        if len(found) > 3 or re.search(r"worldwide|anywhere|any country", j["where"], re.I):
+            found = ["Worldwide / many countries"]
+        for c in found or ["Country not specified"]:
+            count[c] = count.get(c, 0) + 1
+    last = ("Worldwide / many countries", "Country not specified")
+    rows = sorted(count.items(), key=lambda kv: (kv[0] in last, -kv[1], kv[0]))
+    top = max(count.values(), default=1)
+    return "".join(
+        f'<div class="row"><span>{html.escape(c)}</span><i><u style="width:{n * 100 // top}%"></u></i><b>{n}</b></div>'
+        for c, n in rows)
 
 
 def web_page(jobs, seen, head):
@@ -267,12 +324,13 @@ fetch("https://{code}.goatcounter.com/counter/TOTAL.json").then(function(r){{ret
             f'<small>{e(j["company"])} · {e(short(j["where"]))} · via {e(j["source"])}</small></a>'
             for j in items) or "<p><small>No openings found today.</small></p>"
         body += f'<section id="{key}"><h2>{e(title)}</h2>{cards}</section>'
-    nav += '<a href="#featured">Featured</a>'
+    nav += '<a href="#featured">Featured</a><a href="#dashboard">Dashboard</a>'
     body += ('<section id="featured"><h2>Featured</h2>'
              '<p>This Feature is only for CGVFXAI Industry people. Per month charges will be $10 '
              'and Yearly Charges will be $100. Get noticed with top recruiters.</p>'
              '<p>Reach out <a href="mailto:cgvfxaiepj@gmail.com">cgvfxaiepj@gmail.com</a></p>'
              '<p><b>Get your profile and work visible.</b></p></section>')
+    body += f'<section id="dashboard"><h2>Openings by Country</h2>{dashboard(jobs)}</section>'
     with open("index.html", "w", encoding="utf-8") as f:
         f.write(f"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8">
@@ -296,6 +354,11 @@ small{{display:block;color:#555;margin-top:4px}}
 button{{flex:1;padding:10px;border:2px solid #0b4fb3;border-radius:10px;background:#fff;color:#0b4fb3;font-size:.95rem}}
 button.on{{background:#0b4fb3;color:#fff}}
 em{{font-size:.75rem;color:#5b0aa0;margin-left:6px}}
+.row{{display:flex;align-items:center;gap:8px;margin:7px 0;font-size:.85rem}}
+.row span{{width:42%}}
+.row i{{flex:1;background:#eee;border-radius:5px;height:10px}}
+.row u{{display:block;height:10px;min-width:3px;border-radius:5px;background:#f4520d}}
+.row b{{width:34px;text-align:right}}
 [hidden]{{display:none!important}}
 </style></head><body>
 <img src="logo.png" alt="CGVFXAI logo">
