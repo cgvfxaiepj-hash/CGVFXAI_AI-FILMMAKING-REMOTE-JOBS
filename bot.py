@@ -1,28 +1,71 @@
-"""Daily bot: remote AI filmmaking jobs -> JOBS.md (and Telegram, if configured)."""
-import html, json, os, re, sys, urllib.parse, urllib.request
+"""CGVFXAI daily bot: remote AI, 3D/VFX, post and production jobs -> JOBS.md (and Telegram, if configured)."""
+import csv, html, json, os, re, sys, urllib.parse, urllib.request
 from datetime import date
 
 # Company career boards. Add or remove slugs (the last part of the careers-page URL).
 ASHBY = ["runway", "pika", "higgsfield", "openart"]
 GREENHOUSE = ["heygen"]
 
-AI = re.compile(r"\b(ai|a\.i\.|gen ?ai|generative)\b", re.I)
-FILM = re.compile(r"(film|video|cinemat|animat|vfx|motion|storyboard|director|editor|artist|producer|creator)", re.I)
-SKIP = re.compile(r"(engineer|research|scientist|developer|sales|account executive|recruit|counsel|finance)", re.I)
+def rx(pattern):
+    return re.compile(pattern, re.I)
 
 
-# Openings added by hand. They drop off the list after PICKS_UNTIL.
-PICKS_UNTIL = date(2027, 1, 31)
-PICKS = [
-    ("AI Film Director (Music Videos)", "First December Films", "Any country, freelance",
-     "https://1stdecember.com/careers/ai-film-director-music-videos"),
-    ("AI Animation and Cartoon Director", "First December Films", "Any country, freelance",
-     "https://1stdecember.com/careers/ai-animation-and-cartoon-director"),
-    ("AI Video Editor (Remote India)", "Company not named (Vertical Drama Jobs)", "India, contract",
-     "https://verticaldramajobs.com/jobs/early-VDJDEC0926OB9BH"),
-    ("AI Filmmaker, Cinematic Storytelling", "EverAI (via JobLeads)", "Listed in the United States",
-     "https://www.jobleads.com/us/job/remote-ai-filmmaker-cinematic-storytelling-generative-video--united-states--e1dd351d31a090d7a9d552ffb97b4dc68"),
-]
+SECTIONS = [("ai", "AI Remote Jobs"), ("3d", "3D & VFX Remote Jobs"),
+            ("post", "Post Production Remote Jobs"), ("production", "Production Support Remote Jobs")]
+
+AI = rx(r"\b(ai|a\.i\.|gen ?ai|generative)\b")
+FILM = rx(r"(film|video|cinemat|animat|vfx|motion|storyboard|director|editor|artist|producer|creator)")
+NOT_AI_ROLE = rx(r"(engineer|research|scientist|developer|sales|account executive|recruit|counsel|finance)")
+
+THREE_D = rx(r"(\bvfx\b|visual effects|\b(3d|cg) (artist|generalist|animator|model)|model(l)?er\b|model(l)?ing artist"
+             r"|textur(e|ing) artist|surfacing|groom(ing)? (artist|td)|rigging (artist|td)|character rig"
+             r"|look[ -]?dev|lighting (artist|td)|layout artist|pre-?vi[sz]|match[ -]?mov|camera track"
+             r"|\banimator\b|3d animat|(fx|cfx|simulation) (artist|td)|houdini|composit(or|ing)|\broto"
+             r"|(digital )?paint artist|\bdmp\b|matte paint|(pipeline|creature) (td|technical director))")
+POST = rx(r"((video|film|trailer|youtube|offline|online|assistant|post[ -]production) editor|editor\b.*video"
+          r"|colou?rist|sound (designer|design|engineer|editor|mixer)|audio (engineer|editor)|re-?recording mixer"
+          r"|post[ -]production)")
+PRODUCER = rx(r"(line producer|(vfx|animation|post|film|video|cg|creative|executive|content) producer"
+              r"|^(senior |associate |junior )?producer\b)")
+SUPPORT = rx(r"(production (manager|coordinator|supervisor|assistant)|coordinator|department manager"
+             r"|talent acquisition|recruiter)")
+# Coordinators, managers and recruiters count only at film, VFX, animation or game companies.
+STUDIO = rx(r"(\bvfx\b|visual effects|animation|\bfilms?\b|pictures|studios?\b|entertainment|\bgames?\b|post[ -]production)")
+NOT_FILM = rx(r"(manufactur|warehouse|plant|sales|clinical|software|developer|marketing)")
+
+
+# Companies whose whole business is AI video: their creative roles count as AI jobs.
+def section_for(j, ai_company=False):
+    t, both = j["title"], j["title"] + " " + j["company"]
+    if (AI.search(t) or ai_company) and FILM.search(t) and not NOT_AI_ROLE.search(t):
+        return "ai"
+    if not NOT_FILM.search(t):
+        if PRODUCER.search(t):
+            return "production"
+        if SUPPORT.search(t) and STUDIO.search(both):
+            return "production"
+    if THREE_D.search(t) and not re.search(r"(sales|financial|data model|business model)", t, re.I):
+        return "3d"
+    if POST.search(t):
+        return "post"
+    return None
+
+
+# Add your own openings in jobs.csv: section,title,company,location,link
+def manual_jobs():
+    try:
+        with open("jobs.csv", encoding="utf-8-sig", newline="") as f:
+            rows = list(csv.DictReader(f))
+    except FileNotFoundError:
+        return []
+    out = []
+    for r in rows:
+        section = (r.get("section") or "").strip().lower()
+        url = (r.get("link") or "").strip()
+        if section in dict(SECTIONS) and url.startswith("https://") and r.get("title"):
+            j = job(r["title"], r.get("company"), r.get("location"), url, "CGVFXAI team")
+            out.append(dict(j, section=section))
+    return out
 
 
 def get(url):
@@ -38,7 +81,7 @@ def job(title, company, where, url, source):
 
 def jobicy():
     out = []
-    for tag in ("video", "film", "animation", "generative"):
+    for tag in ("video", "film", "animation", "generative", "vfx", "3d", "editor", "producer", "sound"):
         data = get("https://jobicy.com/api/v2/remote-jobs?count=100&tag=" + tag)
         out += [job(j["jobTitle"], j["companyName"], j.get("jobGeo"), j["url"], "Jobicy")
                 for j in data.get("jobs", [])]
@@ -51,10 +94,16 @@ def remotive():
             for j in data.get("jobs", [])]
 
 
+def remoteok():
+    data = get("https://remoteok.com/api")
+    return [job(j.get("position"), j.get("company"), j.get("location"), j.get("url"), "Remote OK")
+            for j in data if j.get("position")]
+
+
 def ashby(slug):
     data = get("https://api.ashbyhq.com/posting-api/job-board/" + slug)
     return [job(j["title"], slug.title(), j.get("location"), j.get("jobUrl"), "Company site")
-            for j in data.get("jobs", []) if j.get("isRemote")]
+            for j in data.get("jobs", []) if j.get("isRemote") and j.get("workplaceType") not in ("OnSite", "Hybrid")]
 
 
 def greenhouse(slug):
@@ -67,29 +116,22 @@ def greenhouse(slug):
     return out
 
 
-def relevant(j, ai_company):
-    t = j["title"]
-    if SKIP.search(t) or not FILM.search(t):
-        return False
-    return ai_company or bool(AI.search(t))
-
-
 def collect():
-    sources = [("Jobicy", jobicy, False), ("Remotive", remotive, False)]
+    sources = [("Jobicy", jobicy, False), ("Remotive", remotive, False), ("Remote OK", remoteok, False)]
     sources += [(s, lambda s=s: ashby(s), True) for s in ASHBY]
     sources += [(s, lambda s=s: greenhouse(s), True) for s in GREENHOUSE]
     jobs, failed = {}, []
     for name, fetch, ai_company in sources:
         try:
             for j in fetch():
-                if j["url"].startswith("https://") and relevant(j, ai_company):
-                    jobs[j["url"]] = j
+                section = section_for(j, ai_company)
+                if section and j["url"].startswith("https://"):
+                    jobs[j["url"]] = dict(j, section=section)
         except Exception as e:
             print(f"{name} failed: {e}", file=sys.stderr)
             failed.append(name)
-    if date.today() <= PICKS_UNTIL:
-        for title, company, where, url in PICKS:
-            jobs.setdefault(url, job(title, company, where, url, "hand-picked 30 Dec 2026"))
+    for j in manual_jobs():
+        jobs[j["url"]] = j
     return list(jobs.values()), failed, len(sources)
 
 
@@ -113,35 +155,62 @@ def chunks(blocks, limit=3800):
         yield cur
 
 
+NAME = "CGVFXAI Education and Production Jobs"
+SITE = "https://cgvfxaiepj-hash.github.io/CGVFXAI_AI-FILMMAKING-REMOTE-JOBS/"
+
+
 def web_page(jobs, seen, head):
     e = html.escape
-    cards = "".join(
-        f'<a href="{e(j["url"])}" target="_blank" rel="noopener">'
-        f'{"<mark>NEW</mark> " if j["url"] not in seen else ""}<b>{e(j["title"])}</b>'
-        f'<small>{e(j["company"])} · {e(j["where"])} · via {e(j["source"])}</small></a>'
-        for j in jobs) or "<p>No matching openings today. Check back tomorrow.</p>"
+    nav, body = "", ""
+    for key, title in SECTIONS:
+        items = [j for j in jobs if j["section"] == key]
+        nav += f'<a href="#{key}">{e(title.replace(" Remote Jobs", ""))} ({len(items)})</a>'
+        cards = "".join(
+            f'<a class="job" href="{e(j["url"])}" target="_blank" rel="noopener">'
+            f'{"<mark>NEW</mark> " if j["url"] not in seen else ""}<b>{e(j["title"])}</b>'
+            f'<small>{e(j["company"])} · {e(j["where"])} · via {e(j["source"])}</small></a>'
+            for j in items) or "<p><small>No openings found today.</small></p>"
+        body += f'<section id="{key}"><h2>{e(title)}</h2>{cards}</section>'
     with open("index.html", "w", encoding="utf-8") as f:
         f.write(f"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>AI Filmmaking Remote Jobs</title>
-<meta property="og:title" content="AI Filmmaking Remote Jobs">
-<meta property="og:description" content="Remote openings, updated daily">
+<title>{NAME}</title>
+<link rel="icon" href="logo.png">
+<meta property="og:title" content="{NAME}">
+<meta property="og:description" content="AI, 3D, VFX, post and production remote jobs">
+<meta property="og:image" content="{SITE}logo.png">
 <style>
 body{{font-family:system-ui,sans-serif;max-width:640px;margin:auto;padding:16px;background:#fff;color:#111}}
-a{{display:block;border:1px solid #ddd;border-radius:10px;padding:12px;margin:10px 0;color:inherit;text-decoration:none}}
+img{{display:block;width:220px;max-width:70%;margin:auto}}
+h1{{text-align:center;font-size:1.3rem;color:#0b4fb3}}
+h2{{font-size:1.1rem;color:#fff;background:linear-gradient(90deg,#0b4fb3,#5b0aa0);padding:10px 12px;border-radius:10px;margin-top:28px}}
+nav{{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}}
+nav a{{border:2px solid #f4520d;border-radius:20px;padding:6px 12px;color:#111;text-decoration:none;font-size:.9rem}}
+input{{box-sizing:border-box;width:100%;padding:12px;margin-top:14px;border:1px solid #bbb;border-radius:10px;font-size:1rem}}
+.job{{display:block;border:1px solid #ddd;border-left:4px solid #f4520d;border-radius:10px;padding:12px;margin:10px 0;color:inherit;text-decoration:none}}
 small{{display:block;color:#555;margin-top:4px}}
+[hidden]{{display:none!important}}
 </style></head><body>
-<h1>AI Filmmaking Remote Jobs</h1>
-<p>{e(head)}</p>
+<img src="logo.png" alt="CGVFXAI logo">
+<h1>{NAME}</h1>
+<p style="text-align:center"><small>{e(head)}</small></p>
+<nav>{nav}</nav>
+<input id="q" type="search" placeholder="Search job, company or country" aria-label="Search jobs">
 <p><small>Check eligibility on the original listing. Never pay to apply.</small></p>
-{cards}
+{body}
+<script>
+document.getElementById("q").addEventListener("input",function(){{
+var q=this.value.toLowerCase();
+document.querySelectorAll(".job").forEach(function(a){{a.hidden=a.textContent.toLowerCase().indexOf(q)<0}});
+}});
+</script>
 </body></html>""")
 
 
 def main():
     jobs, failed, total = collect()
-    if len(failed) == total:
+    if len(failed) == total and not jobs:
         telegram("Job bot: every source failed today. Check the Actions log.")
         sys.exit("All sources failed")
     try:
@@ -152,13 +221,16 @@ def main():
     new = [j for j in jobs if j["url"] not in seen]
     jobs.sort(key=lambda j: j["url"] in seen)
 
-    head = f"AI filmmaking remote jobs, {date.today()}: {len(jobs)} open, {len(new)} new"
+    head = f"Updated {date.today()}: {len(jobs)} open, {len(new)} new"
     if failed:
         head += f"\nCould not check: {', '.join(failed)}"
-    md = [f"# {head}", ""]
-    for j in jobs:
-        tag = "NEW: " if j["url"] not in seen else ""
-        md.append(f"- {tag}[{j['title']}]({j['url']}), {j['company']} ({j['where']}), via {j['source']}")
+    md = [f"# {NAME}", "", head]
+    for key, title in SECTIONS:
+        md += ["", f"## {title}", ""]
+        for j in jobs:
+            if j["section"] == key:
+                tag = "NEW: " if j["url"] not in seen else ""
+                md.append(f"- {tag}[{j['title']}]({j['url']}), {j['company']} ({j['where']}), via {j['source']}")
     with open("JOBS.md", "w") as f:
         f.write("\n".join(md) + "\n")
 
