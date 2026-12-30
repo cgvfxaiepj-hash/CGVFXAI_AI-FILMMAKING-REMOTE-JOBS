@@ -1,6 +1,6 @@
 # CGVFXAI EDUCATION AND PRODUCTION JOBS
 
-Updated 2026-12-30: 375 open, 0 new
+Updated 2026-12-30: 377 open, 1 new
 
 ## AI Jobs
 
@@ -60,6 +60,7 @@ Updated 2026-12-30: 375 open, 0 new
 
 ## 3D & VFX Jobs
 
+- NEW: [Senior Technical Artist (Unity3D | Shaders & Tools) Europe](https://himalayas.app/companies/beffio/jobs/senior-technical-artist-unity3d-shaders-tools-europe?utm_source=api), Beffio (Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Faroe Islands, Finland, France, Germany, Gibraltar, Greece, Guernsey, Holy See (Vatican City State), Hungary, Iceland, Ireland, Isle of Man, Italy, Jersey, Kosovo, Latvia, Liechtenstein, Lithuania, Luxembourg, Malta, Moldova, Monaco, Montenegro, Netherlands, North Macedonia, Norway, Poland, Portugal, Romania, San Marino, Serbia, Slovakia, Slovenia, Spain, Svalbard and Jan Mayen, Sweden, Switzerland, Ukraine, United Kingdom, Åland Islands), via Himalayas
 - [VFX Artist Reviewer](https://himalayas.app/companies/lakshya-digital/jobs/vfx-artist-reviewer?utm_source=api), Lakshya Digital (United States), via Himalayas
 - [VFX Artist](https://himalayas.app/companies/goairship/jobs/vfx-artist?utm_source=api), Airship (United Kingdom), via Himalayas
 - [VFX Artist](https://himalayas.app/companies/streamline-studios/jobs/vfx-artist?utm_source=api), Streamline Studios (Malaysia), via Himalayas
@@ -171,10 +172,11 @@ Updated 2026-12-30: 375 open, 0 new
 - [FX TD - Short Term](https://himalayas.app/companies/framestore/jobs/fx-td-short-term?utm_source=api), Framestore (Australia), via Himalayas
 - [FX Artist](https://himalayas.app/companies/pitch-black-creative-canada-inc/jobs/fx-artist?utm_source=api), Pitch Black Creative Canada Inc. (Canada), via Himalayas
 - [Technical Artist](https://himalayas.app/companies/keywords-studios-plc/jobs/technical-artist?utm_source=api), Keywords Studios Plc (Japan), via Himalayas
-- [Lead Technical Artist (Real-Time Games | Art & Engineering) Europe](https://himalayas.app/companies/beffio/jobs/lead-technical-artist-real-time-games-art-engineering-europe?utm_source=api), Beffio (Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Faroe Islands, Finland, France, Germany, Gibraltar, Greece, Guernsey, Holy See (Vatican City State), Hungary, Iceland, Ireland, Isle of Man, Italy, Jersey, Kosovo, Latvia, Liechtenstein, Lithuania, Luxembourg, Malta, Moldova, Monaco, Montenegro, Netherlands, North Macedonia, Norway, Poland, Portugal, Romania, San Marino, Serbia, Slovakia, Slovenia, Spain, Svalbard and Jan Mayen, Sweden, Switzerland, Ukraine, United Kingdom, Åland Islands), via Himalayas
+- [CG Generalist (Vancouver)](https://himalayas.app/companies/fusefx/jobs/cg-generalist-vancouver?utm_source=api), FuseFX (Canada), via Himalayas
 - [Digital Matte Painting](https://himalayas.app/companies/fusefx/jobs/digital-matte-painting?utm_source=api), FuseFX (India), via Himalayas
 - [Groom Artist](https://himalayas.app/companies/goairship/jobs/groom-artist?utm_source=api), Airship (United Kingdom), via Himalayas
 - [Technical Artist](https://himalayas.app/companies/goairship/jobs/technical-artist?utm_source=api), Airship (United Kingdom), via Himalayas
+- [Lead Technical Artist (Real-Time Games | Art & Engineering) Europe](https://himalayas.app/companies/beffio/jobs/lead-technical-artist-real-time-games-art-engineering-europe?utm_source=api), Beffio (Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Faroe Islands, Finland, France, Germany, Gibraltar, Greece, Guernsey, Holy See (Vatican City State), Hungary, Iceland, Ireland, Isle of Man, Italy, Jersey, Kosovo, Latvia, Liechtenstein, Lithuania, Luxembourg, Malta, Moldova, Monaco, Montenegro, Netherlands, North Macedonia, Norway, Poland, Portugal, Romania, San Marino, Serbia, Slovakia, Slovenia, Spain, Svalbard and Jan Mayen, Sweden, Switzerland, Ukraine, United Kingdom, Åland Islands), via Himalayas
 - [Senior Unity Technical Artist](https://himalayas.app/companies/gamepoint/jobs/senior-unity-technical-artist?utm_source=api), GamePoint (Poland), via Himalayas
 - [Technical Artist (Malta/Remote)](https://himalayas.app/companies/play-magic/jobs/technical-artist-malta-remote?utm_source=api), Play Magic (Malta), via Himalayas
 - [Technical Artist](https://himalayas.app/companies/meta4/jobs/technical-artist?utm_source=api), META4 (Canada), via Himalayas
@@ -202,8 +204,8 @@ Updated 2026-12-30: 375 open, 0 new
 - [Senior Technical Artist, Rigging - Unpublished R&D Product](https://www.riotgames.com/en/work-with-us/job/8410913?gh_jid=8410913), Riotgames (Shanghai, China), via Company site
 - [Senior VFX Artist - Unpublished R&D Product](https://www.riotgames.com/en/work-with-us/job/8279807?gh_jid=8279807), Riotgames (Shanghai, China), via Company site
 - [Technical Artist, Tools & Pipeline - Unpublished R&D Product](https://www.riotgames.com/en/work-with-us/job/8398161?gh_jid=8398161), Riotgames (Sydney, Australia), via Company site
-- [Lead Character Artist](https://epicgames.com/careers/jobs/6286042004?gh_jid=6286042004), Epicgames (BLANK,BLANK,Multiple Locations), via Company site
 - [Lead Character Artist](https://epicgames.com/careers/jobs/6284369004?gh_jid=6284369004), Epicgames (Cary,North Carolina,United States), via Company site
+- [Lead Character Artist](https://epicgames.com/careers/jobs/6286042004?gh_jid=6286042004), Epicgames (BLANK,BLANK,Multiple Locations), via Company site
 - [Principal Animator](https://epicgames.com/careers/jobs/6242257004?gh_jid=6242257004), Epicgames (Cary,North Carolina,United States), via Company site
 - [Principal Animator](https://epicgames.com/careers/jobs/6266520004?gh_jid=6266520004), Epicgames (BLANK,BLANK,Multiple Locations), via Company site
 - [Senior Character Artist](https://epicgames.com/careers/jobs/6224462004?gh_jid=6224462004), Epicgames (Cary,North Carolina,United States), via Company site
@@ -259,6 +261,7 @@ Updated 2026-12-30: 375 open, 0 new
 - [3D Motion Graphics Artist - Junior](https://himalayas.app/companies/negativ-design/jobs/3d-motion-graphics-artist-junior?utm_source=api), Negativ Design (United States), via Himalayas
 - [2D UI Motion Designer (Game)](https://himalayas.app/companies/ilogos-game-studios/jobs/2d-ui-motion-designer-game?utm_source=api), iLogos Game Studios (Worldwide), via Himalayas
 - [Senior Motion Designer](https://himalayas.app/companies/novra/jobs/senior-motion-designer?utm_source=api), Novra (Albania, Andorra, Anguilla, Antigua and Barbuda, Argentina, Armenia, Aruba, Austria, Azerbaijan, Bahamas, Bahrain, Barbados, Belarus, Belgium, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Bosnia and Herzegovina, Brazil, Bulgaria, Canada, Cayman Islands, Chile, Colombia, Costa Rica, Croatia, Cuba, Curaçao, Cyprus, Czechia, Denmark, Dominica, Dominican Republic, Ecuador, El Salvador, Estonia, Falkland Islands (Malvinas), Faroe Islands, Finland, France, French Guiana, Georgia, Germany, Gibraltar, Greece, Greenland, Grenada, Guadeloupe, Guatemala, Guernsey, Guyana, Haiti, Holy See (Vatican City State), Honduras, Hungary, Iceland, Iraq, Ireland, Isle of Man, Israel, Italy, Jamaica, Jersey, Jordan, Kosovo, Kuwait, Latvia, Lebanon, Liechtenstein, Lithuania, Luxembourg, Malta, Martinique, Mexico, Moldova, Monaco, Montenegro, Montserrat, Netherlands, Nicaragua, North Macedonia, Norway, Oman, Palestine, State of, Panama, Paraguay, Peru, Poland, Portugal, Puerto Rico, Qatar, Romania, Russian Federation, Saint Barthélemy, Saint Kitts and Nevis, Saint Lucia, Saint Martin (French part), Saint Pierre and Miquelon, Saint Vincent and the Grenadines, San Marino, Saudi Arabia, Serbia, Sint Maarten (Dutch part), Slovakia, Slovenia, South Africa, Spain, Suriname, Svalbard and Jan Mayen, Sweden, Switzerland, Syrian Arab Republic, Trinidad and Tobago, Turkey, Turks and Caicos Islands, Ukraine, United Arab Emirates, United Kingdom, United States, United States Minor Outlying Islands, Uruguay, Venezuela, Virgin Islands, British, Virgin Islands, U.S., Yemen, Åland Islands), via Himalayas
+- [Sr. Motion Designer](https://himalayas.app/companies/vibrant-emotional-health/jobs/sr-motion-designer?utm_source=api), Vibrant Emotional Health (United States), via Himalayas
 - [Freelance Marketing Artists: Video Ad Producers, Motion Graphics Designers,,Vi](https://himalayas.app/companies/tamatem/jobs/freelance-marketing-artists-video-ad-producers-motion-graphics-designers-vi?utm_source=api), Tamatem (Jordan), via Himalayas
 - [Photo and Video editor](https://himalayas.app/companies/remote-va/jobs/photo-and-video-editor?utm_source=api), Remote VA (Philippines), via Himalayas
 - [Video Editor (Freelance), Simplicissimus & fern](https://himalayas.app/companies/electrify-video-partners/jobs/video-editor-freelance-simplicissimus-fern?utm_source=api), Electrify Video Partners (France, Germany), via Himalayas
@@ -347,7 +350,6 @@ Updated 2026-12-30: 375 open, 0 new
 - [Mid- or Senior-Level Motion Graphics Designer (Healthcare/Corporate, strong typo](https://himalayas.app/companies/authentica-media/jobs/mid-or-senior-level-motion-graphics-designer-healthcare-corporate-strong-typo?utm_source=api), Authentica Media (Argentina, Brazil, Canada, Chile, Colombia, Costa Rica, Mexico, Peru, United Kingdom, United States, Venezuela), via Himalayas
 - [Technical Motion Designer](https://himalayas.app/companies/newfangled-studios/jobs/technical-motion-designer-9864842543?utm_source=api), Newfangled Studios (Canada, United States), via Himalayas
 - [Senior Motion Designer](https://himalayas.app/companies/clever-recruiting/jobs/senior-motion-designer?utm_source=api), Clever Recruiting (Germany), via Himalayas
-- [Sr. Motion Designer](https://himalayas.app/companies/vibrant-emotional-health/jobs/sr-motion-designer?utm_source=api), Vibrant Emotional Health (United States), via Himalayas
 - [Motion Graphics Editor](https://himalayas.app/companies/highscale/jobs/motion-graphics-editor?utm_source=api), HIGHSCALE (Philippines), via Himalayas
 - [Graphic & Motion Designer - Ads](https://himalayas.app/companies/emf-media/jobs/graphic-motion-designer-ads?utm_source=api), EMF Media (France), via Himalayas
 - [Production/Post Production Specialists](https://himalayas.app/companies/lifted-an-upwork-company/jobs/production-post-production-specialists-2653803998?utm_source=api), Lifted (an Upwork Company) (Canada), via Himalayas
