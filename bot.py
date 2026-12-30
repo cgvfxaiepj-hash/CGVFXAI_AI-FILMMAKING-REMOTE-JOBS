@@ -174,26 +174,6 @@ def greenhouse(slug):
     return out
 
 
-# Jobs posted by recruiters: a published Google Sheet tab holding approved rows only.
-def recruiter_jobs():
-    sheet = os.getenv("JOBS_SHEET_CSV")
-    if not sheet:
-        return []
-    with urllib.request.urlopen(sheet, timeout=30) as r:
-        text = r.read().decode("utf-8-sig")
-    names = {"ai": "ai", "3d & vfx": "3d", "post production": "post", "production support": "production"}
-    out = []
-    for row in csv.DictReader(text.splitlines()):
-        r = {(k or "").strip().lower(): (v or "").strip() for k, v in row.items()}
-        section = names.get(r.get("section", "").lower())
-        url = r.get("apply link", "")
-        if section and url.startswith("https://") and r.get("job title"):
-            mode = "remote" if r.get("work type", "").lower() == "remote" else "onsite"
-            j = job(r["job title"], r.get("company"), r.get("location"), url, "Recruiter", mode)
-            out.append(dict(j, section=section))
-    return out
-
-
 def collect():
     sources = [("Jobicy", jobicy, False), ("Remotive", remotive, False), ("Remote OK", remoteok, False),
                ("Himalayas", himalayas, False), ("We Work Remotely", weworkremotely, False),
@@ -215,11 +195,6 @@ def collect():
         except Exception as e:
             print(f"{name} failed: {e}", file=sys.stderr)
             failed.append(name)
-    try:
-        for j in recruiter_jobs():
-            jobs[j["url"]] = j
-    except Exception as e:
-        print(f"Recruiter sheet failed: {e}", file=sys.stderr)
     # Studio boards to try. A missing board is skipped.
     for slug in STUDIO_BOARDS:
         try:
@@ -270,9 +245,6 @@ def web_page(jobs, seen, head):
             site = json.load(f)
     except (OSError, ValueError):
         site = {}
-    form = site.get("post_job_form", "")
-    post = (f'<a class="post" href="{e(form)}" target="_blank" rel="noopener">Recruiters: Post a Job</a>'
-            if form.startswith("https://") else "")
     code = re.sub(r"[^a-z0-9-]", "", site.get("goatcounter_code", "").lower())
     counter = (f'''<p id="visits" style="text-align:center"></p>
 <script data-goatcounter="https://{code}.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
@@ -317,14 +289,12 @@ small{{display:block;color:#555;margin-top:4px}}
 .tabs{{display:flex;gap:8px;margin:12px 0}}
 button{{flex:1;padding:10px;border:2px solid #0b4fb3;border-radius:10px;background:#fff;color:#0b4fb3;font-size:.95rem}}
 button.on{{background:#0b4fb3;color:#fff}}
-.post{{display:block;text-align:center;background:#f4520d;color:#fff;padding:12px;border-radius:10px;text-decoration:none;font-weight:bold}}
 em{{font-size:.75rem;color:#5b0aa0;margin-left:6px}}
 [hidden]{{display:none!important}}
 </style></head><body>
 <img src="logo.png" alt="CGVFXAI logo">
 <h1>{NAME}</h1>
 <p style="text-align:center"><small>{e(head)}</small></p>
-{post}
 {tabs}
 <nav>{nav}</nav>
 <input id="q" type="search" placeholder="Search job, company or country" aria-label="Search jobs">
