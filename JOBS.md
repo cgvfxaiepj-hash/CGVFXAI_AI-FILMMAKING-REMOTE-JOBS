@@ -1,6 +1,6 @@
 # CGVFXAI EDUCATION AND PRODUCTION JOBS
 
-Updated 2026-12-30: 377 open, 1 new
+Updated 2026-12-30: 375 open, 0 new
 
 ## AI Jobs
 
@@ -60,7 +60,6 @@ Updated 2026-12-30: 377 open, 1 new
 
 ## 3D & VFX Jobs
 
-- NEW: [Senior Technical Artist (Unity3D | Shaders & Tools) Europe](https://himalayas.app/companies/beffio/jobs/senior-technical-artist-unity3d-shaders-tools-europe?utm_source=api), Beffio (Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Faroe Islands, Finland, France, Germany, Gibraltar, Greece, Guernsey, Holy See (Vatican City State), Hungary, Iceland, Ireland, Isle of Man, Italy, Jersey, Kosovo, Latvia, Liechtenstein, Lithuania, Luxembourg, Malta, Moldova, Monaco, Montenegro, Netherlands, North Macedonia, Norway, Poland, Portugal, Romania, San Marino, Serbia, Slovakia, Slovenia, Spain, Svalbard and Jan Mayen, Sweden, Switzerland, Ukraine, United Kingdom, Åland Islands), via Himalayas
 - [VFX Artist Reviewer](https://himalayas.app/companies/lakshya-digital/jobs/vfx-artist-reviewer?utm_source=api), Lakshya Digital (United States), via Himalayas
 - [VFX Artist](https://himalayas.app/companies/goairship/jobs/vfx-artist?utm_source=api), Airship (United Kingdom), via Himalayas
 - [VFX Artist](https://himalayas.app/companies/streamline-studios/jobs/vfx-artist?utm_source=api), Streamline Studios (Malaysia), via Himalayas
@@ -176,7 +175,6 @@ Updated 2026-12-30: 377 open, 1 new
 - [Digital Matte Painting](https://himalayas.app/companies/fusefx/jobs/digital-matte-painting?utm_source=api), FuseFX (India), via Himalayas
 - [Groom Artist](https://himalayas.app/companies/goairship/jobs/groom-artist?utm_source=api), Airship (United Kingdom), via Himalayas
 - [Technical Artist](https://himalayas.app/companies/goairship/jobs/technical-artist?utm_source=api), Airship (United Kingdom), via Himalayas
-- [Lead Technical Artist (Real-Time Games | Art & Engineering) Europe](https://himalayas.app/companies/beffio/jobs/lead-technical-artist-real-time-games-art-engineering-europe?utm_source=api), Beffio (Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Faroe Islands, Finland, France, Germany, Gibraltar, Greece, Guernsey, Holy See (Vatican City State), Hungary, Iceland, Ireland, Isle of Man, Italy, Jersey, Kosovo, Latvia, Liechtenstein, Lithuania, Luxembourg, Malta, Moldova, Monaco, Montenegro, Netherlands, North Macedonia, Norway, Poland, Portugal, Romania, San Marino, Serbia, Slovakia, Slovenia, Spain, Svalbard and Jan Mayen, Sweden, Switzerland, Ukraine, United Kingdom, Åland Islands), via Himalayas
 - [Senior Unity Technical Artist](https://himalayas.app/companies/gamepoint/jobs/senior-unity-technical-artist?utm_source=api), GamePoint (Poland), via Himalayas
 - [Technical Artist (Malta/Remote)](https://himalayas.app/companies/play-magic/jobs/technical-artist-malta-remote?utm_source=api), Play Magic (Malta), via Himalayas
 - [Technical Artist](https://himalayas.app/companies/meta4/jobs/technical-artist?utm_source=api), META4 (Canada), via Himalayas
@@ -204,8 +202,8 @@ Updated 2026-12-30: 377 open, 1 new
 - [Senior Technical Artist, Rigging - Unpublished R&D Product](https://www.riotgames.com/en/work-with-us/job/8410913?gh_jid=8410913), Riotgames (Shanghai, China), via Company site
 - [Senior VFX Artist - Unpublished R&D Product](https://www.riotgames.com/en/work-with-us/job/8279807?gh_jid=8279807), Riotgames (Shanghai, China), via Company site
 - [Technical Artist, Tools & Pipeline - Unpublished R&D Product](https://www.riotgames.com/en/work-with-us/job/8398161?gh_jid=8398161), Riotgames (Sydney, Australia), via Company site
-- [Lead Character Artist](https://epicgames.com/careers/jobs/6284369004?gh_jid=6284369004), Epicgames (Cary,North Carolina,United States), via Company site
 - [Lead Character Artist](https://epicgames.com/careers/jobs/6286042004?gh_jid=6286042004), Epicgames (BLANK,BLANK,Multiple Locations), via Company site
+- [Lead Character Artist](https://epicgames.com/careers/jobs/6284369004?gh_jid=6284369004), Epicgames (Cary,North Carolina,United States), via Company site
 - [Principal Animator](https://epicgames.com/careers/jobs/6242257004?gh_jid=6242257004), Epicgames (Cary,North Carolina,United States), via Company site
 - [Principal Animator](https://epicgames.com/careers/jobs/6266520004?gh_jid=6266520004), Epicgames (BLANK,BLANK,Multiple Locations), via Company site
 - [Senior Character Artist](https://epicgames.com/careers/jobs/6224462004?gh_jid=6224462004), Epicgames (Cary,North Carolina,United States), via Company site
