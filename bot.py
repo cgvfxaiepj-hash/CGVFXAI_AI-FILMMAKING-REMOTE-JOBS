@@ -96,6 +96,32 @@ def chunks(blocks, limit=3800):
         yield cur
 
 
+def web_page(jobs, seen, head):
+    e = html.escape
+    cards = "".join(
+        f'<a href="{e(j["url"])}" target="_blank" rel="noopener">'
+        f'{"<mark>NEW</mark> " if j["url"] not in seen else ""}<b>{e(j["title"])}</b>'
+        f'<small>{e(j["company"])} · {e(j["where"])} · via {e(j["source"])}</small></a>'
+        for j in jobs) or "<p>No matching openings today. Check back tomorrow.</p>"
+    with open("index.html", "w", encoding="utf-8") as f:
+        f.write(f"""<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI Filmmaking Remote Jobs</title>
+<meta property="og:title" content="AI Filmmaking Remote Jobs">
+<meta property="og:description" content="Remote openings, updated daily">
+<style>
+body{{font-family:system-ui,sans-serif;max-width:640px;margin:auto;padding:16px;background:#fff;color:#111}}
+a{{display:block;border:1px solid #ddd;border-radius:10px;padding:12px;margin:10px 0;color:inherit;text-decoration:none}}
+small{{display:block;color:#555;margin-top:4px}}
+</style></head><body>
+<h1>AI Filmmaking Remote Jobs</h1>
+<p>{e(head)}</p>
+<p><small>Check eligibility on the original listing. Never pay to apply.</small></p>
+{cards}
+</body></html>""")
+
+
 def main():
     jobs, failed, total = collect()
     if len(failed) == total:
@@ -118,6 +144,8 @@ def main():
         md.append(f"- {tag}[{j['title']}]({j['url']}), {j['company']} ({j['where']}), via {j['source']}")
     with open("JOBS.md", "w") as f:
         f.write("\n".join(md) + "\n")
+
+    web_page(jobs, seen, head)
 
     blocks = [head] + [f"{j['title']}\n{j['company']} | {j['where']} | via {j['source']}\n{j['url']}" for j in new]
     for message in chunks(blocks):
