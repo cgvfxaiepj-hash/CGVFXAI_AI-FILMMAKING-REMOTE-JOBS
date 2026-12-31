@@ -1,6 +1,6 @@
 # CGVFXAI EDUCATION AND PRODUCTION JOBS
 
-Updated 2026-12-31: 374 open, 0 new
+Updated 2026-12-31: 374 open, 1 new
 
 ## AI Jobs
 
@@ -203,8 +203,8 @@ Updated 2026-12-31: 374 open, 0 new
 - [Senior Technical Artist, Rigging - Unpublished R&D Product](https://www.riotgames.com/en/work-with-us/job/8410913?gh_jid=8410913), Riotgames (Shanghai, China), via Company site
 - [Senior VFX Artist - Unpublished R&D Product](https://www.riotgames.com/en/work-with-us/job/8279807?gh_jid=8279807), Riotgames (Shanghai, China), via Company site
 - [Technical Artist, Tools & Pipeline - Unpublished R&D Product](https://www.riotgames.com/en/work-with-us/job/8398161?gh_jid=8398161), Riotgames (Sydney, Australia), via Company site
-- [Lead Character Artist](https://epicgames.com/careers/jobs/6284369004?gh_jid=6284369004), Epicgames (Cary,North Carolina,United States), via Company site
 - [Lead Character Artist](https://epicgames.com/careers/jobs/6286042004?gh_jid=6286042004), Epicgames (BLANK,BLANK,Multiple Locations), via Company site
+- [Lead Character Artist](https://epicgames.com/careers/jobs/6284369004?gh_jid=6284369004), Epicgames (Cary,North Carolina,United States), via Company site
 - [Principal Animator](https://epicgames.com/careers/jobs/6242257004?gh_jid=6242257004), Epicgames (Cary,North Carolina,United States), via Company site
 - [Principal Animator](https://epicgames.com/careers/jobs/6266520004?gh_jid=6266520004), Epicgames (BLANK,BLANK,Multiple Locations), via Company site
 - [Senior Character Artist](https://epicgames.com/careers/jobs/6224462004?gh_jid=6224462004), Epicgames (Cary,North Carolina,United States), via Company site
@@ -251,8 +251,8 @@ Updated 2026-12-31: 374 open, 0 new
 
 ## Post Production Jobs
 
+- NEW: [Visual and Motion Designer](https://himalayas.app/companies/consensys-io/jobs/visual-and-motion-designer?utm_source=api), Consensys (Afghanistan, Albania, Algeria, Andorra, Angola, Anguilla, Antarctica, Antigua and Barbuda, Argentina, Armenia, Aruba, Austria, Azerbaijan, Bahamas, Bahrain, Barbados, Belarus, Belgium, Belize, Benin, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Bosnia and Herzegovina, Botswana, Bouvet Island, Brazil, Bulgaria, Burkina Faso, Burundi, Cabo Verde, Cameroon, Canada, Cayman Islands, Central African Republic, Chad, Chile, Colombia, Comoros, Congo, Congo, The Democratic Republic of the, Cook Islands, Costa Rica, Croatia, Cuba, Curaçao, Cyprus, Czechia, Côte d'Ivoire, Denmark, Djibouti, Dominica, Dominican Republic, Ecuador, Egypt, El Salvador, Equatorial Guinea, Eritrea, Estonia, Eswatini, Ethiopia, Falkland Islands (Malvinas), Faroe Islands, Finland, France, French Guiana, French Southern Territories, Gabon, Gambia, Georgia, Germany, Ghana, Gibraltar, Greece, Greenland, Grenada, Guadeloupe, Guatemala, Guernsey, Guinea, Guinea-Bissau, Guyana, Haiti, Heard Island and McDonald Islands, Holy See (Vatican City State), Honduras, Hungary, Iceland, Iran, Iraq, Ireland, Isle of Man, Israel, Italy, Jamaica, Jersey, Jordan, Kazakhstan, Kenya, Kosovo, Kuwait, Kyrgyzstan, Latvia, Lebanon, Lesotho, Liberia, Libya, Liechtenstein, Lithuania, Luxembourg, Madagascar, Malawi, Mali, Malta, Martinique, Mauritania, Mauritius, Mayotte, Mexico, Moldova, Monaco, Montenegro, Montserrat, Morocco, Mozambique, Namibia, Netherlands, Nicaragua, Niger, Nigeria, North Macedonia, Norway, Oman, Palestine, State of, Panama, Paraguay, Peru, Poland, Portugal, Puerto Rico, Qatar, Romania, Rwanda, Réunion, Saint Barthélemy, Saint Helena, Ascension and Tristan da Cunha, Saint Kitts and Nevis, Saint Lucia, Saint Martin (French part), Saint Pierre and Miquelon, Saint Vincent and the Grenadines, San Marino, Sao Tome and Principe, Saudi Arabia, Senegal, Serbia, Seychelles, Sierra Leone, Sint Maarten (Dutch part), Slovakia, Slovenia, Somalia, South Africa, South Georgia and the South Sandwich Islands, South Sudan, Spain, Sudan, Suriname, Svalbard and Jan Mayen, Sweden, Switzerland, Syrian Arab Republic, Tajikistan, Tanzania, Togo, Trinidad and Tobago, Tunisia, Turkey, Turkmenistan, Turks and Caicos Islands, Uganda, Ukraine, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Venezuela, Virgin Islands, British, Virgin Islands, U.S., Western Sahara, Yemen, Zambia, Zimbabwe, Åland Islands), via Himalayas
 - [Freelance Motion Designer](https://jobicy.com/jobs/172129-freelance-motion-designer), HUSH (USA), via Jobicy
-- [Visual and Motion Designer](https://jobicy.com/jobs/171036-visual-and-motion-designer), Consensys (EMEA,  LATAM,  Canada,  USA), via Jobicy
 - [Video Editor](https://remoteOK.com/remote-jobs/remote-video-editor-awe-inspired-1139436), Awe Inspired (Not stated), via Remote OK
 - [Senior Post Production Producer](https://himalayas.app/companies/indg/jobs/senior-post-production-producer?utm_source=api), INDG (Netherlands), via Himalayas
 - [Visual and Motion Designer / Marketing Designer (Contract )](https://himalayas.app/companies/ares-interactive/jobs/visual-and-motion-designer-marketing-designer-contract?utm_source=api), Ares Interactive (Germany), via Himalayas
