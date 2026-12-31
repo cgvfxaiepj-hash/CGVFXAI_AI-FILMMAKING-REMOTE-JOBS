@@ -330,6 +330,10 @@ def web_page(jobs, seen, head):
              f'{dashboard(jobs)}<small>A job open in two or three countries counts under each, '
              f'so the rows can add up to more than the total.</small></section>')
     body += ('<footer><p><b>Sources and Credits</b></p><small>With thanks to <a href="https://himalayas.app" target="_blank" rel="noopener">Himalayas</a>, <a href="https://jobicy.com" target="_blank" rel="noopener">Jobicy</a>, <a href="https://remoteok.com" target="_blank" rel="noopener">Remote OK</a>, <a href="https://weworkremotely.com" target="_blank" rel="noopener">We Work Remotely</a>, <a href="https://remotive.com" target="_blank" rel="noopener">Remotive</a>, <a href="https://www.workingnomads.com" target="_blank" rel="noopener">Working Nomads</a>, and to the public career pages of the studios and AI companies listed. All job listings belong to their original publishers. CGVFXAI is not affiliated with or endorsed by them.</small></footer>')
+    new = sum(j["url"] not in seen for j in jobs)
+    post = "\n".join([f"{NAME}", f"Today's job openings: {len(jobs)}" + (f" ({new} new)" if new else "")]
+                     + [f"- {t}: {sum(j['section'] == k for j in jobs)}" for k, t in SECTIONS]
+                     + ["", f"See all jobs: {SITE}", "Free to browse. Beware of frauds in our name."])
     with open("index.html", "w", encoding="utf-8") as f:
         f.write(f"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8">
@@ -358,13 +362,21 @@ em{{font-size:.75rem;color:#5b0aa0;margin-left:6px}}
 .row i{{flex:1;background:#eee;border-radius:5px;height:10px}}
 .row u{{display:block;height:10px;min-width:3px;border-radius:5px;background:#f4520d}}
 .row b{{width:34px;text-align:right}}
+.follow{{text-align:center;margin:10px 0 14px}}
+.follow a{{display:inline-block;color:#fff;text-decoration:none;border-radius:20px;padding:9px 20px;margin:8px 4px 0}}
+textarea{{box-sizing:border-box;width:100%;height:260px;font-size:.95rem}}
 [hidden]{{display:none!important}}
 </style></head><body>
 <img src="logo.png" alt="CGVFXAI logo">
 <h1>{NAME}</h1>
+<div class="follow"><b>Follow for daily job updates</b><br>
+<a style="background:#0f7a5a" href="https://whatsapp.com/channel/0029Vb8Pnp3IiRosvyMGIC36" target="_blank" rel="noopener">WhatsApp</a>
+<a style="background:#0a66c2" href="https://www.linkedin.com/company/cgvfxai-education-and-production-jobs/" target="_blank" rel="noopener">LinkedIn</a></div>
 <p style="text-align:center;font-size:.75rem;opacity:.75;margin:0 12px 12px"><b>DISCLAIMER</b><br>CGVFXAI EDUCATION AND PRODUCTION JOBS IS A FREE SERVICE FOR THE INDUSTRY. KINDLY BE AWARE OF ANY FRAUDS IN THIS NAME.</p>
 {tabs}
 <nav>{nav}</nav>
+<div id="today" hidden><p><b>Today's post</b></p><textarea id="posttext" readonly>{e(post)}</textarea>
+<p><button id="copy">Copy</button></p></div>
 <input id="q" type="search" placeholder="Search anything: job, company, country" aria-label="Search jobs">
 <p id="found" style="text-align:center;font-weight:bold"></p>
 <p><small>Check eligibility on the original listing. Never pay to apply.</small></p>
@@ -388,9 +400,16 @@ if(!sec.hidden)any=true;
 document.getElementById("found").textContent=words.length?(found?"Matching jobs: "+found:any?"":"Nothing found"):"";
 }}
 box.addEventListener("input",show);
-document.querySelectorAll("button").forEach(function(b){{b.addEventListener("click",function(){{
+var post=document.getElementById("today"),copy=document.getElementById("copy");
+function showPost(){{post.hidden=location.hash!=="#today"}}
+window.addEventListener("hashchange",showPost);showPost();
+copy.addEventListener("click",function(){{
+var t=document.getElementById("posttext");t.select();
+(navigator.clipboard?navigator.clipboard.writeText(t.value):Promise.reject()).catch(function(){{document.execCommand("copy")}});
+copy.textContent="Copied"}});
+document.querySelectorAll(".tabs button").forEach(function(b){{b.addEventListener("click",function(){{
 mode=b.dataset.f;
-document.querySelectorAll("button").forEach(function(x){{x.className=x===b?"on":""}});
+document.querySelectorAll(".tabs button").forEach(function(x){{x.className=x===b?"on":""}});
 show();
 }})}});
 </script>
