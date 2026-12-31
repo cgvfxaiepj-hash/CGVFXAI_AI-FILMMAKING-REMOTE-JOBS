@@ -22,7 +22,7 @@ jobs:
       - run: |
           git config user.name "job-bot"
           git config user.email "job-bot@users.noreply.github.com"
-          git add JOBS.md seen.json index.html
+          git add JOBS.md seen.json index.html TODAY.md
           git diff --cached --quiet || git commit -m "Daily jobs update"
           git push
       - run: mkdir _site && cp index.html logo.png _site/
