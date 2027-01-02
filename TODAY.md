@@ -1,6 +1,6 @@
 ```
 CGVFXAI EDUCATION AND PRODUCTION JOBS
-Today's job openings: 375 (4 new)
+Today's job openings: 375 (2 new)
 - AI Jobs: 53
 - 3D & VFX Jobs: 190
 - Post Production Jobs: 118
